@@ -1,0 +1,182 @@
+[
+  {
+    "text": "The price of reliability is the pursuit of the utmost simplicity.",
+    "author": "Tony Hoare",
+    "source": "https://www.cs.princeton.edu/courses/archive/spring10/cos333/hoare.turing.pdf"
+  },
+  {
+    "text": "Thus, programs must be written for people to read, and only incidentally for machines to execute.",
+    "author": "Harold Abelson and Gerald Jay Sussman",
+    "source": "https://dspace.mit.edu/entities/publication/72d5df5e-0034-440f-b1f5-5e0bd45308d8"
+  },
+  {
+    "text": "Functions should be short and sweet, and do just one thing.",
+    "author": "Linux Kernel Coding Style",
+    "source": "https://docs.kernel.org/process/coding-style.html#functions"
+  },
+  {
+    "text": "C is quirky, flawed, and an enormous success.",
+    "author": "Dennis Ritchie",
+    "source": "https://www.bell-labs.com/usr/dmr/www/chist.pdf"
+  },
+  {
+    "text": "Any fool can write code that a computer can understand. Good programmers write code that humans can understand.",
+    "author": "Martin Fowler",
+    "source": "https://www.thoughtworks.com/en-us/insights/books/refactoring2"
+  },
+  {
+    "text": "Explicit is better than implicit.",
+    "author": "Tim Peters",
+    "source": "https://peps.python.org/pep-0020/"
+  },
+  {
+    "text": "Simple is better than complex.",
+    "author": "Tim Peters",
+    "source": "https://peps.python.org/pep-0020/"
+  },
+  {
+    "text": "If the implementation is hard to explain, it’s a bad idea.",
+    "author": "Tim Peters",
+    "source": "https://peps.python.org/pep-0020/"
+  },
+  {
+    "text": "Simplicity is a choice.",
+    "author": "Rich Hickey",
+    "source": "https://www.infoq.com/presentations/Simple-Made-Easy/"
+  },
+  {
+    "text": "Make each program do one thing well.",
+    "author": "M. D. McIlroy, E. N. Pinson, and B. A. Tague",
+    "source": "https://en.blog.marcinszewczyk.net/assets/posts/unix-commands-cheat-sheet/references/mcilroy1978.pdf"
+  },
+  {
+    "text": "You Aren’t Going to Need It.",
+    "author": "Extreme Programming",
+    "source": "https://martinfowler.com/articles/designDead.html"
+  },
+  {
+    "text": "Do the Simplest Thing that Could Possibly Work.",
+    "author": "Extreme Programming",
+    "source": "https://martinfowler.com/articles/designDead.html"
+  },
+  {
+    "text": "Program testing can be a very effective way to show the presence of bugs, but is hopelessly inadequate for showing their absence.",
+    "author": "Edsger W. Dijkstra",
+    "source": "https://www.cs.utexas.edu/~EWD/transcriptions/EWD03xx/!SV-EWD340.html"
+  },
+  {
+    "text": "Everyone knows that debugging is twice as hard as writing a program in the first place.",
+    "author": "Brian W. Kernighan and P. J. Plauger",
+    "source": "https://seriouscomputerist.atariverse.com/media/pdf/book/Elements%20of%20Programming%20Style.pdf"
+  },
+  {
+    "text": "Working software is the primary measure of progress.",
+    "author": "Agile Manifesto",
+    "source": "https://agilemanifesto.org/principles.html"
+  },
+  {
+    "text": "Simplicity—the art of maximizing the amount of work not done—is essential.",
+    "author": "Agile Manifesto",
+    "source": "https://agilemanifesto.org/principles.html"
+  },
+  {
+    "text": "For each desired change, make the change easy (warning: this may be hard), then make the easy change.",
+    "author": "Kent Beck",
+    "source": "https://martinfowler.com/articles/agile-aus-2018.html"
+  },
+  {
+    "text": "Hope is not a strategy.",
+    "author": "Google SRE",
+    "source": "https://sre.google/sre-book/introduction/"
+  },
+  {
+    "text": "Security is a process, not a product.",
+    "author": "Bruce Schneier",
+    "source": "https://www.schneier.com/news/archives/2004/09/beyond_fear.html"
+  },
+  {
+    "text": "Everything fails, all the time.",
+    "author": "Werner Vogels",
+    "source": "https://aws.amazon.com/blogs/aws/aws-ready-to-weather-the-storm/"
+  },
+  {
+    "text": "A little copying is better than a little dependency.",
+    "author": "Rob Pike",
+    "source": "https://go-proverbs.github.io/"
+  },
+  {
+    "text": "The bigger the interface, the weaker the abstraction.",
+    "author": "Rob Pike",
+    "source": "https://go-proverbs.github.io/"
+  },
+  {
+    "text": "Make the zero value useful.",
+    "author": "Rob Pike",
+    "source": "https://go-proverbs.github.io/"
+  },
+  {
+    "text": "Errors are values.",
+    "author": "Rob Pike",
+    "source": "https://go-proverbs.github.io/"
+  },
+  {
+    "text": "A language that doesn’t affect the way you think about programming is not worth knowing.",
+    "author": "Alan J. Perlis",
+    "source": "https://www.cs.yale.edu/homes/perlis-alan/quotes.html"
+  },
+  {
+    "text": "One man’s constant is another man’s variable.",
+    "author": "Alan J. Perlis",
+    "source": "https://www.cs.yale.edu/homes/perlis-alan/quotes.html"
+  },
+  {
+    "text": "…all observable behaviors of your system will be depended on by somebody.",
+    "author": "Hyrum Wright",
+    "source": "https://www.hyrumslaw.com/"
+  },
+  {
+    "text": "Cool URIs don’t change.",
+    "author": "Tim Berners-Lee",
+    "source": "https://www.w3.org/Provider/Style/URI"
+  },
+  {
+    "text": "Small. Fast. Reliable. Choose any three.",
+    "author": "SQLite",
+    "source": "https://www2.sqlite.org/index.html"
+  },
+  {
+    "text": "git — the stupid content tracker",
+    "author": "Git Documentation",
+    "source": "https://git-scm.com/docs/git"
+  },
+  {
+    "text": "It Has To Work.",
+    "author": "RFC 1925",
+    "source": "https://www.rfc-editor.org/rfc/rfc1925.html"
+  },
+  {
+    "text": "With sufficient thrust, pigs fly just fine.",
+    "author": "RFC 1925",
+    "source": "https://www.rfc-editor.org/rfc/rfc1925.html"
+  },
+  {
+    "text": "Good, Fast, Cheap: Pick any two (you can’t have all three).",
+    "author": "RFC 1925",
+    "source": "https://www.rfc-editor.org/rfc/rfc1925.html"
+  },
+  {
+    "text": "Given enough eyeballs, all bugs are shallow.",
+    "author": "Eric S. Raymond",
+    "source": "https://catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/ar01s04.html"
+  },
+  {
+    "text": "Think of ‘free speech,’ not ‘free beer.’",
+    "author": "Richard Stallman",
+    "source": "https://www.gnu.org/philosophy/open-source-misses-the-point.html"
+  },
+  {
+    "text": "The power of the Web is in its universality. Access by everyone regardless of disability is an essential aspect.",
+    "author": "Tim Berners-Lee",
+    "source": "https://www.w3.org/2011/07/22-eo-minutes"
+  }
+]

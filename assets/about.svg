@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" role="img" aria-labelledby="title description">
+  <title id="title">About Heinz</title>
+  <desc id="description">A terminal transcript introducing Heinz, a freelance full-stack developer based in Banyumas, Indonesia.</desc>
+  <style>
+    svg {
+      --text: #ecf4ff;
+      --prompt: #7df9ff;
+      --command: #d2a8ff;
+      --variable: #ffa657;
+    }
+
+    text {
+      font-family: ui-monospace, Consolas, monospace;
+      fill: var(--text);
+    }
+
+    .prompt {
+      fill: var(--prompt);
+    }
+
+    .command {
+      fill: var(--command);
+      font-weight: 600;
+    }
+
+    .variable {
+      fill: var(--variable);
+    }
+
+    .cursor {
+      fill: var(--prompt);
+      animation: blink 1.4s step-end infinite;
+    }
+
+    @keyframes blink {
+      55% {
+        opacity: 0;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .cursor {
+        animation: none;
+      }
+    }
+  </style>
+  <rect width="760" height="420" rx="24" fill="#080c18" aria-hidden="true" />
+  <rect x="1" y="1" width="758" height="418" rx="23" fill="none" stroke="#3178c6" stroke-opacity=".3" aria-hidden="true" />
+  <path d="M1 52H759" fill="none" stroke="#3178c6" stroke-opacity=".3" aria-hidden="true" />
+  <g aria-hidden="true">
+    <circle cx="32" cy="26" r="5" fill="#ff5f57" />
+    <circle cx="50" cy="26" r="5" fill="#febc2e" />
+    <circle cx="68" cy="26" r="5" fill="#28c840" />
+  </g>
+  <text x="380" y="31" text-anchor="middle" font-size="15" font-weight="700">About Me</text>
+  <g font-size="16">
+    <text x="32" y="77">
+      <tspan class="prompt">heinz@dev:~$</tspan>
+      <tspan class="command">whoami</tspan>
+    </text>
+    <text x="48" y="101">Ahmad Haizul Amany (Heinz)</text>
+    <text x="32" y="133">
+      <tspan class="prompt">heinz@dev:~$</tspan>
+      <tspan class="command">cat</tspan> about.txt
+    </text>
+    <text x="48" y="157">
+      <tspan x="48">Freelance full-stack developer focused on Next.js and TypeScript,</tspan>
+      <tspan x="48" dy="20">building server-first applications with a design-meets-engineering</tspan>
+      <tspan x="48" dy="20">approach.</tspan>
+      <tspan x="48" dy="26">Currently studying Informatics at Universitas Nahdlatul</tspan>
+      <tspan x="48" dy="20">Ulama Al Ghazali, based <tspan class="command">in</tspan> Banyumas, Central Java, Indonesia.</tspan>
+    </text>
+    <text x="32" y="277">
+      <tspan class="prompt">heinz@dev:~$</tspan>
+      <tspan class="command">cat</tspan> philosophy.txt
+    </text>
+    <text x="48" y="301">
+      <tspan x="48">Calm, intentional interfaces. Content workflows that don’t</tspan>
+      <tspan x="48" dy="20">need constant code changes to stay fresh. From self-hosted</tspan>
+      <tspan x="48" dy="20">tools to small business systems.</tspan>
+    </text>
+    <text x="32" y="375">
+      <tspan class="prompt">heinz@dev:~$</tspan>
+      <tspan class="command">echo</tspan>
+      <tspan class="variable">$STATUS</tspan>
+    </text>
+    <text x="48" y="399">Open to contributing to open-source projects.</text>
+  </g>
+  <rect class="cursor" x="282" y="362" width="8" height="16" rx="1.5" aria-hidden="true" />
+</svg>

@@ -1,0 +1,1160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="570" viewBox="0 0 1000 570" role="img">
+  <title>Heinz — Living Identity</title>
+  <desc>Animated colored ASCII portrait and name. REPOSITORIES: 28. STARS: 8. CONTRIBUTIONS: 458. FOLLOWERS: 2</desc>
+  <defs>
+    <linearGradient id="edge">
+      <stop stop-color="#3178c6" />
+      <stop offset="1" stop-color="#b594ff" />
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#8a9bb9" stroke-opacity=".08" />
+    </pattern>
+    <pattern id="ascii" width="5" height="7" patternUnits="userSpaceOnUse">
+      <text y="6" font-family="monospace" font-size="7" fill="#ecf4ff">#</text>
+    </pattern>
+    <radialGradient id="halo">
+      <stop stop-color="#3178c6" stop-opacity=".16" />
+      <stop offset="1" stop-color="#3178c6" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <style>
+    @keyframes arrive {
+
+      0%,
+      5% {
+        opacity: 0;
+        transform: translateY(18px)
+      }
+
+      24%,
+      92% {
+        opacity: 1;
+        transform: translateY(0)
+      }
+
+      100% {
+        opacity: 0;
+        transform: translateY(0)
+      }
+    }
+
+    @keyframes name {
+
+      0%,
+      18% {
+        opacity: 0;
+        transform: translateX(-15px)
+      }
+
+      34%,
+      92% {
+        opacity: 1;
+        transform: translateX(0)
+      }
+
+      100% {
+        opacity: 0
+      }
+    }
+
+    @keyframes scan {
+      0% {
+        transform: translateY(0);
+        opacity: 0
+      }
+
+      8% {
+        opacity: .8
+      }
+
+      30% {
+        transform: translateY(330px);
+        opacity: 0
+      }
+
+      100% {
+        transform: translateY(330px);
+        opacity: 0
+      }
+    }
+
+    @keyframes orbit {
+      to {
+        transform: rotate(360deg)
+      }
+    }
+
+    @keyframes breathe {
+      50% {
+        opacity: .35
+      }
+    }
+
+    .portrait {
+      animation: arrive 16s ease-in-out infinite
+    }
+
+    .name {
+      animation: name 16s ease-in-out infinite
+    }
+
+    .scan {
+      animation: scan 16s linear infinite
+    }
+
+    .orbit {
+      transform-origin: 790px 250px;
+      animation: orbit 48s linear infinite
+    }
+
+    .pulse {
+      animation: breathe 5s ease-in-out infinite
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+
+      .portrait,
+      .name,
+      .scan,
+      .orbit,
+      .pulse {
+        animation: none
+      }
+
+      .scan {
+        display: none
+      }
+    }
+  </style>
+  <rect width="1000" height="570" rx="24" fill="#080c18" />
+  <rect x="1" y="1" width="998" height="568" rx="23" fill="url(#grid)" stroke="#3178c6" stroke-opacity=".3" />
+  <ellipse cx="790" cy="245" rx="260" ry="245" fill="url(#halo)" />
+  <g font-family="monospace" fill="#8a9bb9">
+    <text x="40" y="44" font-size="11" letter-spacing="3">LIVING IDENTITY</text>
+    <text x="960" y="44" text-anchor="end" font-size="15">@demonicheinz</text>
+  </g>
+  <g class="orbit" fill="none" stroke="url(#edge)" stroke-opacity=".5">
+    <circle cx="790" cy="250" r="181" stroke-dasharray="90 28 2 28" />
+    <circle cx="790" cy="250" r="190" stroke-opacity=".15" />
+  </g>
+  <g transform="translate(630 98)">
+    <g class="portrait" font-family="monospace">
+      <text x="250.0" y="30.0" fill="#434548" opacity="1" font-size="5.8">#</text>
+      <text x="240.0" y="45.0" fill="#45464c" opacity="1" font-size="5.8">#</text>
+      <text x="245.0" y="45.0" fill="#4d4f52" opacity="1" font-size="5.8">#</text>
+      <text x="250.0" y="45.0" fill="#535558" opacity="1" font-size="5.8">#</text>
+      <text x="195.0" y="50.0" fill="#44454b" opacity="1" font-size="5.8">#</text>
+      <text x="200.0" y="50.0" fill="#999aa2" opacity="1" font-size="5.8">+</text>
+      <text x="210.0" y="50.0" fill="#8a8d92" opacity="1" font-size="5.8">+</text>
+      <text x="215.0" y="50.0" fill="#93949a" opacity="1" font-size="5.8">+</text>
+      <text x="220.0" y="50.0" fill="#8d8e94" opacity="1" font-size="5.8">+</text>
+      <text x="225.0" y="50.0" fill="#8e8f95" opacity="1" font-size="5.8">+</text>
+      <text x="230.0" y="50.0" fill="#8b8c92" opacity="1" font-size="5.8">+</text>
+      <text x="235.0" y="50.0" fill="#6a6b71" opacity="1" font-size="5.8">#</text>
+      <text x="240.0" y="50.0" fill="#7a7b81" opacity="1" font-size="5.8">#</text>
+      <text x="245.0" y="50.0" fill="#76787b" opacity="1" font-size="5.8">#</text>
+      <text x="250.0" y="50.0" fill="#4c4e51" opacity="1" font-size="5.8">#</text>
+      <text x="90.0" y="55.0" fill="#51525a" opacity="1" font-size="5.8">#</text>
+      <text x="95.0" y="55.0" fill="#5d5e66" opacity="1" font-size="5.8">#</text>
+      <text x="100.0" y="55.0" fill="#909199" opacity="1" font-size="5.8">+</text>
+      <text x="105.0" y="55.0" fill="#87898c" opacity="1" font-size="5.8">#</text>
+      <text x="130.0" y="55.0" fill="#888894" opacity="1" font-size="5.8">#</text>
+      <text x="135.0" y="55.0" fill="#93949a" opacity="1" font-size="5.8">#</text>
+      <text x="140.0" y="55.0" fill="#424349" opacity="1" font-size="5.8">#</text>
+      <text x="150.0" y="55.0" fill="#57595a" opacity="1" font-size="5.8">#</text>
+      <text x="155.0" y="55.0" fill="#6a6c6d" opacity="1" font-size="5.8">#</text>
+      <text x="160.0" y="55.0" fill="#57595a" opacity="1" font-size="5.8">#</text>
+      <text x="200.0" y="55.0" fill="#95969e" opacity="1" font-size="5.8">#</text>
+      <text x="205.0" y="55.0" fill="#a9acb1" opacity="1" font-size="5.8">+</text>
+      <text x="210.0" y="55.0" fill="#4c4f54" opacity="1" font-size="5.8">#</text>
+      <text x="215.0" y="55.0" fill="#5f6066" opacity="1" font-size="5.8">#</text>
+      <text x="220.0" y="55.0" fill="#5a5b61" opacity="1" font-size="5.8">#</text>
+      <text x="225.0" y="55.0" fill="#595a60" opacity="1" font-size="5.8">#</text>
+      <text x="230.0" y="55.0" fill="#54555b" opacity="1" font-size="5.8">#</text>
+      <text x="235.0" y="55.0" fill="#606167" opacity="1" font-size="5.8">#</text>
+      <text x="240.0" y="55.0" fill="#696a70" opacity="1" font-size="5.8">#</text>
+      <text x="245.0" y="55.0" fill="#626467" opacity="1" font-size="5.8">#</text>
+      <text x="250.0" y="55.0" fill="#4f5154" opacity="1" font-size="5.8">#</text>
+      <text x="265.0" y="55.0" fill="#585a5d" opacity="1" font-size="5.8">#</text>
+      <text x="80.0" y="60.0" fill="#95969c" opacity="1" font-size="5.8">+</text>
+      <text x="85.0" y="60.0" fill="#46474d" opacity="1" font-size="5.8">#</text>
+      <text x="90.0" y="60.0" fill="#2a2b31" opacity="1" font-size="5.8">#</text>
+      <text x="95.0" y="60.0" fill="#44454b" opacity="1" font-size="5.8">#</text>
+      <text x="100.0" y="60.0" fill="#5d5e64" opacity="1" font-size="5.8">#</text>
+      <text x="105.0" y="60.0" fill="#626369" opacity="1" font-size="5.8">#</text>
+      <text x="125.0" y="60.0" fill="#8c8f94" opacity="1" font-size="5.8">#</text>
+      <text x="130.0" y="60.0" fill="#93969b" opacity="1" font-size="5.8">+</text>
+      <text x="135.0" y="60.0" fill="#a4a7ac" opacity="1" font-size="5.8">+</text>
+      <text x="140.0" y="60.0" fill="#9c9fa4" opacity="1" font-size="5.8">+</text>
+      <text x="145.0" y="60.0" fill="#999ba4" opacity="1" font-size="5.8">+</text>
+      <text x="150.0" y="60.0" fill="#93959e" opacity="1" font-size="5.8">+</text>
+      <text x="155.0" y="60.0" fill="#8e9099" opacity="1" font-size="5.8">+</text>
+      <text x="160.0" y="60.0" fill="#898b94" opacity="1" font-size="5.8">+</text>
+      <text x="165.0" y="60.0" fill="#7e8089" opacity="1" font-size="5.8">#</text>
+      <text x="170.0" y="60.0" fill="#7d7e86" opacity="1" font-size="5.8">#</text>
+      <text x="205.0" y="60.0" fill="#686971" opacity="1" font-size="5.8">#</text>
+      <text x="210.0" y="60.0" fill="#55565e" opacity="1" font-size="5.8">#</text>
+      <text x="215.0" y="60.0" fill="#595b64" opacity="1" font-size="5.8">#</text>
+      <text x="220.0" y="60.0" fill="#4d4f58" opacity="1" font-size="5.8">#</text>
+      <text x="225.0" y="60.0" fill="#62626c" opacity="1" font-size="5.8">#</text>
+      <text x="230.0" y="60.0" fill="#7f8086" opacity="1" font-size="5.8">+</text>
+      <text x="235.0" y="60.0" fill="#77787e" opacity="1" font-size="5.8">#</text>
+      <text x="240.0" y="60.0" fill="#73747a" opacity="1" font-size="5.8">#</text>
+      <text x="245.0" y="60.0" fill="#55565c" opacity="1" font-size="5.8">#</text>
+      <text x="250.0" y="60.0" fill="#6d6e74" opacity="1" font-size="5.8">#</text>
+      <text x="255.0" y="60.0" fill="#56575d" opacity="1" font-size="5.8">#</text>
+      <text x="260.0" y="60.0" fill="#45474a" opacity="1" font-size="5.8">#</text>
+      <text x="265.0" y="60.0" fill="#6d6f72" opacity="1" font-size="5.8">#</text>
+      <text x="80.0" y="65.0" fill="#47484e" opacity="1" font-size="5.8">#</text>
+      <text x="85.0" y="65.0" fill="#818288" opacity="1" font-size="5.8">+</text>
+      <text x="90.0" y="65.0" fill="#505157" opacity="1" font-size="5.8">#</text>
+      <text x="120.0" y="65.0" fill="#989a9b" opacity="1" font-size="5.8">#</text>
+      <text x="125.0" y="65.0" fill="#a6a9ae" opacity="1" font-size="5.8">+</text>
+      <text x="130.0" y="65.0" fill="#b2b5ba" opacity="1" font-size="5.8">+</text>
+      <text x="135.0" y="65.0" fill="#b2b5ba" opacity="1" font-size="5.8">+</text>
+      <text x="140.0" y="65.0" fill="#b5b8bd" opacity="1" font-size="5.8">+</text>
+      <text x="145.0" y="65.0" fill="#bdbfc8" opacity="1" font-size="5.8">+</text>
+      <text x="150.0" y="65.0" fill="#a8aab3" opacity="1" font-size="5.8">+</text>
+      <text x="155.0" y="65.0" fill="#a6a8b1" opacity="1" font-size="5.8">+</text>
+      <text x="160.0" y="65.0" fill="#a8aab3" opacity="1" font-size="5.8">+</text>
+      <text x="165.0" y="65.0" fill="#9c9ea7" opacity="1" font-size="5.8">+</text>
+      <text x="170.0" y="65.0" fill="#92929e" opacity="1" font-size="5.8">+</text>
+      <text x="175.0" y="65.0" fill="#888991" opacity="1" font-size="5.8">#</text>
+      <text x="215.0" y="65.0" fill="#555760" opacity="1" font-size="5.8">#</text>
+      <text x="220.0" y="65.0" fill="#595b64" opacity="1" font-size="5.8">#</text>
+      <text x="225.0" y="65.0" fill="#3a3a44" opacity="1" font-size="5.8">#</text>
+      <text x="230.0" y="65.0" fill="#77787e" opacity="1" font-size="5.8">#</text>
+      <text x="235.0" y="65.0" fill="#a4a5ab" opacity="1" font-size="5.8">+</text>
+      <text x="240.0" y="65.0" fill="#68696f" opacity="1" font-size="5.8">#</text>
+      <text x="245.0" y="65.0" fill="#73747a" opacity="1" font-size="5.8">#</text>
+      <text x="250.0" y="65.0" fill="#7d7e84" opacity="1" font-size="5.8">+</text>
+      <text x="255.0" y="65.0" fill="#78797f" opacity="1" font-size="5.8">#</text>
+      <text x="260.0" y="65.0" fill="#6c6e71" opacity="1" font-size="5.8">#</text>
+      <text x="265.0" y="65.0" fill="#717376" opacity="1" font-size="5.8">#</text>
+      <text x="270.0" y="65.0" fill="#4a4c4f" opacity="1" font-size="5.8">#</text>
+      <text x="75.0" y="70.0" fill="#87898c" opacity="1" font-size="5.8">#</text>
+      <text x="80.0" y="70.0" fill="#9b9ba5" opacity="1" font-size="5.8">+</text>
+      <text x="85.0" y="70.0" fill="#5c5c66" opacity="1" font-size="5.8">#</text>
+      <text x="115.0" y="70.0" fill="#838689" opacity="1" font-size="5.8">#</text>
+      <text x="120.0" y="70.0" fill="#a7aaad" opacity="1" font-size="5.8">+</text>
+      <text x="125.0" y="70.0" fill="#adb0b3" opacity="1" font-size="5.8">+</text>
+      <text x="130.0" y="70.0" fill="#b3b6b9" opacity="1" font-size="5.8">+</text>
+      <text x="135.0" y="70.0" fill="#bdbfc2" opacity="1" font-size="5.8">+</text>
+      <text x="140.0" y="70.0" fill="#bfc1c4" opacity="1" font-size="5.8">+</text>
+      <text x="145.0" y="70.0" fill="#bec0c3" opacity="1" font-size="5.8">+</text>
+      <text x="150.0" y="70.0" fill="#bdbfc2" opacity="1" font-size="5.8">+</text>
+      <text x="155.0" y="70.0" fill="#bec0c3" opacity="1" font-size="5.8">+</text>
+      <text x="160.0" y="70.0" fill="#bfc1c4" opacity="1" font-size="5.8">+</text>
+      <text x="165.0" y="70.0" fill="#b7b9bc" opacity="1" font-size="5.8">+</text>
+      <text x="170.0" y="70.0" fill="#b3b6b9" opacity="1" font-size="5.8">+</text>
+      <text x="175.0" y="70.0" fill="#9b9ea1" opacity="1" font-size="5.8">+</text>
+      <text x="180.0" y="70.0" fill="#83848c" opacity="1" font-size="5.8">#</text>
+      <text x="215.0" y="70.0" fill="#58595f" opacity="1" font-size="5.8">#</text>
+      <text x="220.0" y="70.0" fill="#64646e" opacity="1" font-size="5.8">#</text>
+      <text x="225.0" y="70.0" fill="#0f1114" opacity="1" font-size="5.8">#</text>
+      <text x="230.0" y="70.0" fill="#a1a2aa" opacity="1" font-size="5.8">+</text>
+      <text x="235.0" y="70.0" fill="#64656d" opacity="1" font-size="5.8">#</text>
+      <text x="240.0" y="70.0" fill="#35363e" opacity="1" font-size="5.8">#</text>
+      <text x="245.0" y="70.0" fill="#4e4f55" opacity="1" font-size="5.8">#</text>
+      <text x="250.0" y="70.0" fill="#88898f" opacity="1" font-size="5.8">+</text>
+      <text x="255.0" y="70.0" fill="#3c3d43" opacity="1" font-size="5.8">#</text>
+      <text x="260.0" y="70.0" fill="#434548" opacity="1" font-size="5.8">#</text>
+      <text x="265.0" y="70.0" fill="#727477" opacity="1" font-size="5.8">#</text>
+      <text x="75.0" y="75.0" fill="#919396" opacity="1" font-size="5.8">+</text>
+      <text x="80.0" y="75.0" fill="#a8a8b2" opacity="1" font-size="5.8">+</text>
+      <text x="85.0" y="75.0" fill="#53535d" opacity="1" font-size="5.8">#</text>
+      <text x="110.0" y="75.0" fill="#4b4d4e" opacity="1" font-size="5.8">#</text>
+      <text x="115.0" y="75.0" fill="#a8abae" opacity="1" font-size="5.8">+</text>
+      <text x="120.0" y="75.0" fill="#acafb2" opacity="1" font-size="5.8">+</text>
+      <text x="125.0" y="75.0" fill="#b4b7ba" opacity="1" font-size="5.8">+</text>
+      <text x="130.0" y="75.0" fill="#bcbfc2" opacity="1" font-size="5.8">+</text>
+      <text x="135.0" y="75.0" fill="#c0c2c5" opacity="1" font-size="5.8">+</text>
+      <text x="140.0" y="75.0" fill="#dadcdf" opacity="1" font-size="5.8">+</text>
+      <text x="145.0" y="75.0" fill="#c8cacd" opacity="1" font-size="5.8">+</text>
+      <text x="150.0" y="75.0" fill="#c6c8cb" opacity="1" font-size="5.8">+</text>
+      <text x="155.0" y="75.0" fill="#bec0c3" opacity="1" font-size="5.8">+</text>
+      <text x="160.0" y="75.0" fill="#c4c6c9" opacity="1" font-size="5.8">+</text>
+      <text x="165.0" y="75.0" fill="#bcbec1" opacity="1" font-size="5.8">+</text>
+      <text x="170.0" y="75.0" fill="#bdc0c3" opacity="1" font-size="5.8">+</text>
+      <text x="175.0" y="75.0" fill="#afb2b5" opacity="1" font-size="5.8">+</text>
+      <text x="180.0" y="75.0" fill="#a5a6ae" opacity="1" font-size="5.8">+</text>
+      <text x="185.0" y="75.0" fill="#595b5e" opacity="1" font-size="5.8">#</text>
+      <text x="210.0" y="75.0" fill="#5a5d64" opacity="1" font-size="5.8">#</text>
+      <text x="215.0" y="75.0" fill="#8f9098" opacity="1" font-size="5.8">+</text>
+      <text x="220.0" y="75.0" fill="#56585b" opacity="1" font-size="5.8">#</text>
+      <text x="225.0" y="75.0" fill="#303235" opacity="1" font-size="5.8">#</text>
+      <text x="230.0" y="75.0" fill="#6e6f77" opacity="1" font-size="5.8">#</text>
+      <text x="235.0" y="75.0" fill="#696973" opacity="1" font-size="5.8">#</text>
+      <text x="240.0" y="75.0" fill="#787882" opacity="1" font-size="5.8">#</text>
+      <text x="245.0" y="75.0" fill="#616268" opacity="1" font-size="5.8">#</text>
+      <text x="250.0" y="75.0" fill="#808187" opacity="1" font-size="5.8">+</text>
+      <text x="255.0" y="75.0" fill="#47484e" opacity="1" font-size="5.8">#</text>
+      <text x="260.0" y="75.0" fill="#3a3c3f" opacity="1" font-size="5.8">#</text>
+      <text x="265.0" y="75.0" fill="#434548" opacity="1" font-size="5.8">#</text>
+      <text x="75.0" y="80.0" fill="#828487" opacity="1" font-size="5.8">#</text>
+      <text x="80.0" y="80.0" fill="#adaeb4" opacity="1" font-size="5.8">+</text>
+      <text x="85.0" y="80.0" fill="#5c5d63" opacity="1" font-size="5.8">#</text>
+      <text x="110.0" y="80.0" fill="#adacae" opacity="1" font-size="5.8">+</text>
+      <text x="115.0" y="80.0" fill="#b1b4b7" opacity="1" font-size="5.8">+</text>
+      <text x="120.0" y="80.0" fill="#b0b3b6" opacity="1" font-size="5.8">+</text>
+      <text x="125.0" y="80.0" fill="#b6b8bb" opacity="1" font-size="5.8">+</text>
+      <text x="130.0" y="80.0" fill="#bfc1c4" opacity="1" font-size="5.8">+</text>
+      <text x="135.0" y="80.0" fill="#c4c6c9" opacity="1" font-size="5.8">+</text>
+      <text x="140.0" y="80.0" fill="#c1c3c6" opacity="1" font-size="5.8">+</text>
+      <text x="145.0" y="80.0" fill="#c8cacd" opacity="1" font-size="5.8">+</text>
+      <text x="150.0" y="80.0" fill="#c5c7ca" opacity="1" font-size="5.8">+</text>
+      <text x="155.0" y="80.0" fill="#c5c7ca" opacity="1" font-size="5.8">+</text>
+      <text x="160.0" y="80.0" fill="#c0c2c5" opacity="1" font-size="5.8">+</text>
+      <text x="165.0" y="80.0" fill="#c1c3c6" opacity="1" font-size="5.8">+</text>
+      <text x="170.0" y="80.0" fill="#a7a9ac" opacity="1" font-size="5.8">+</text>
+      <text x="175.0" y="80.0" fill="#c1c3c6" opacity="1" font-size="5.8">+</text>
+      <text x="180.0" y="80.0" fill="#bdc0c3" opacity="1" font-size="5.8">+</text>
+      <text x="185.0" y="80.0" fill="#b4b7ba" opacity="1" font-size="5.8">+</text>
+      <text x="210.0" y="80.0" fill="#4c4d55" opacity="1" font-size="5.8">#</text>
+      <text x="215.0" y="80.0" fill="#67686e" opacity="1" font-size="5.8">#</text>
+      <text x="220.0" y="80.0" fill="#35363c" opacity="1" font-size="5.8">#</text>
+      <text x="225.0" y="80.0" fill="#9b9ea3" opacity="1" font-size="5.8">+</text>
+      <text x="230.0" y="80.0" fill="#777a7f" opacity="1" font-size="5.8">#</text>
+      <text x="235.0" y="80.0" fill="#a2a4a7" opacity="1" font-size="5.8">+</text>
+      <text x="240.0" y="80.0" fill="#b6b8bb" opacity="1" font-size="5.8">+</text>
+      <text x="245.0" y="80.0" fill="#a5a6ac" opacity="1" font-size="5.8">+</text>
+      <text x="250.0" y="80.0" fill="#84858b" opacity="1" font-size="5.8">#</text>
+      <text x="255.0" y="80.0" fill="#56575d" opacity="1" font-size="5.8">#</text>
+      <text x="260.0" y="80.0" fill="#66676f" opacity="1" font-size="5.8">#</text>
+      <text x="265.0" y="80.0" fill="#505255" opacity="1" font-size="5.8">#</text>
+      <text x="70.0" y="85.0" fill="#45464e" opacity="1" font-size="5.8">#</text>
+      <text x="75.0" y="85.0" fill="#595a62" opacity="1" font-size="5.8">#</text>
+      <text x="80.0" y="85.0" fill="#55565c" opacity="1" font-size="5.8">#</text>
+      <text x="85.0" y="85.0" fill="#5d5e64" opacity="1" font-size="5.8">#</text>
+      <text x="90.0" y="85.0" fill="#6f7078" opacity="1" font-size="5.8">#</text>
+      <text x="110.0" y="85.0" fill="#9a999b" opacity="1" font-size="5.8">+</text>
+      <text x="115.0" y="85.0" fill="#b1b4b7" opacity="1" font-size="5.8">+</text>
+      <text x="120.0" y="85.0" fill="#b4b7ba" opacity="1" font-size="5.8">+</text>
+      <text x="125.0" y="85.0" fill="#c1c3c6" opacity="1" font-size="5.8">+</text>
+      <text x="130.0" y="85.0" fill="#c4c6c9" opacity="1" font-size="5.8">+</text>
+      <text x="135.0" y="85.0" fill="#c3c5c8" opacity="1" font-size="5.8">+</text>
+      <text x="140.0" y="85.0" fill="#c8cacd" opacity="1" font-size="5.8">+</text>
+      <text x="145.0" y="85.0" fill="#ccced1" opacity="1" font-size="5.8">+</text>
+      <text x="150.0" y="85.0" fill="#ced0d3" opacity="1" font-size="5.8">+</text>
+      <text x="155.0" y="85.0" fill="#d3d5d8" opacity="1" font-size="5.8">+</text>
+      <text x="160.0" y="85.0" fill="#c5c7ca" opacity="1" font-size="5.8">+</text>
+      <text x="165.0" y="85.0" fill="#c1c3c6" opacity="1" font-size="5.8">+</text>
+      <text x="170.0" y="85.0" fill="#c4c6c9" opacity="1" font-size="5.8">+</text>
+      <text x="175.0" y="85.0" fill="#bfc1c4" opacity="1" font-size="5.8">+</text>
+      <text x="180.0" y="85.0" fill="#bfc2c5" opacity="1" font-size="5.8">+</text>
+      <text x="185.0" y="85.0" fill="#b8bbbe" opacity="1" font-size="5.8">+</text>
+      <text x="190.0" y="85.0" fill="#b1b3b4" opacity="1" font-size="5.8">+</text>
+      <text x="215.0" y="85.0" fill="#babbc1" opacity="1" font-size="5.8">+</text>
+      <text x="220.0" y="85.0" fill="#86878d" opacity="1" font-size="5.8">+</text>
+      <text x="225.0" y="85.0" fill="#909398" opacity="1" font-size="5.8">+</text>
+      <text x="230.0" y="85.0" fill="#999ca1" opacity="1" font-size="5.8">+</text>
+      <text x="235.0" y="85.0" fill="#bfc1c4" opacity="1" font-size="5.8">+</text>
+      <text x="240.0" y="85.0" fill="#b9bbbe" opacity="1" font-size="5.8">+</text>
+      <text x="245.0" y="85.0" fill="#b7b8be" opacity="1" font-size="5.8">+</text>
+      <text x="250.0" y="85.0" fill="#9c9da3" opacity="1" font-size="5.8">+</text>
+      <text x="255.0" y="85.0" fill="#64656b" opacity="1" font-size="5.8">#</text>
+      <text x="260.0" y="85.0" fill="#5e5f67" opacity="1" font-size="5.8">#</text>
+      <text x="60.0" y="90.0" fill="#84858d" opacity="1" font-size="5.8">#</text>
+      <text x="65.0" y="90.0" fill="#4d4e56" opacity="1" font-size="5.8">#</text>
+      <text x="70.0" y="90.0" fill="#4d4d59" opacity="1" font-size="5.8">#</text>
+      <text x="75.0" y="90.0" fill="#9f9fab" opacity="1" font-size="5.8">+</text>
+      <text x="80.0" y="90.0" fill="#898b8c" opacity="1" font-size="5.8">#</text>
+      <text x="90.0" y="90.0" fill="#696b6c" opacity="1" font-size="5.8">#</text>
+      <text x="110.0" y="90.0" fill="#96949b" opacity="1" font-size="5.8">+</text>
+      <text x="115.0" y="90.0" fill="#a6a8ab" opacity="1" font-size="5.8">+</text>
+      <text x="120.0" y="90.0" fill="#bfc1c4" opacity="1" font-size="5.8">+</text>
+      <text x="125.0" y="90.0" fill="#c1c3c6" opacity="1" font-size="5.8">+</text>
+      <text x="130.0" y="90.0" fill="#c7c9cc" opacity="1" font-size="5.8">+</text>
+      <text x="135.0" y="90.0" fill="#c8cacd" opacity="1" font-size="5.8">+</text>
+      <text x="140.0" y="90.0" fill="#cdcfd2" opacity="1" font-size="5.8">+</text>
+      <text x="145.0" y="90.0" fill="#cacccf" opacity="1" font-size="5.8">+</text>
+      <text x="150.0" y="90.0" fill="#cacccf" opacity="1" font-size="5.8">+</text>
+      <text x="155.0" y="90.0" fill="#cacccf" opacity="1" font-size="5.8">+</text>
+      <text x="160.0" y="90.0" fill="#c9cbce" opacity="1" font-size="5.8">+</text>
+      <text x="165.0" y="90.0" fill="#ccced1" opacity="1" font-size="5.8">+</text>
+      <text x="170.0" y="90.0" fill="#646669" opacity="1" font-size="5.8">#</text>
+      <text x="175.0" y="90.0" fill="#313336" opacity="1" font-size="5.8">#</text>
+      <text x="180.0" y="90.0" fill="#aeb0b3" opacity="1" font-size="5.8">+</text>
+      <text x="185.0" y="90.0" fill="#c0c2c5" opacity="1" font-size="5.8">+</text>
+      <text x="190.0" y="90.0" fill="#afb0b8" opacity="1" font-size="5.8">+</text>
+      <text x="210.0" y="90.0" fill="#54555d" opacity="1" font-size="5.8">#</text>
+      <text x="215.0" y="90.0" fill="#43444a" opacity="1" font-size="5.8">#</text>
+      <text x="220.0" y="90.0" fill="#4f5056" opacity="1" font-size="5.8">#</text>
+      <text x="225.0" y="90.0" fill="#71737c" opacity="1" font-size="5.8">#</text>
+      <text x="230.0" y="90.0" fill="#93959e" opacity="1" font-size="5.8">+</text>
+      <text x="235.0" y="90.0" fill="#bbbdc0" opacity="1" font-size="5.8">+</text>
+      <text x="240.0" y="90.0" fill="#bcbec1" opacity="1" font-size="5.8">+</text>
+      <text x="245.0" y="90.0" fill="#babdc2" opacity="1" font-size="5.8">+</text>
+      <text x="250.0" y="90.0" fill="#a5a7b0" opacity="1" font-size="5.8">+</text>
+      <text x="255.0" y="90.0" fill="#666875" opacity="1" font-size="5.8">#</text>
+      <text x="110.0" y="95.0" fill="#a09ea5" opacity="1" font-size="5.8">+</text>
+      <text x="115.0" y="95.0" fill="#b8babd" opacity="1" font-size="5.8">+</text>
+      <text x="120.0" y="95.0" fill="#848689" opacity="1" font-size="5.8">#</text>
+      <text x="125.0" y="95.0" fill="#b0b2b5" opacity="1" font-size="5.8">+</text>
+      <text x="130.0" y="95.0" fill="#cfd1d4" opacity="1" font-size="5.8">+</text>
+      <text x="135.0" y="95.0" fill="#d5d7da" opacity="1" font-size="5.8">+</text>
+      <text x="140.0" y="95.0" fill="#cdcfd2" opacity="1" font-size="5.8">+</text>
+      <text x="145.0" y="95.0" fill="#ced0d3" opacity="1" font-size="5.8">+</text>
+      <text x="150.0" y="95.0" fill="#c5c7ca" opacity="1" font-size="5.8">+</text>
+      <text x="155.0" y="95.0" fill="#404245" opacity="1" font-size="5.8">#</text>
+      <text x="160.0" y="95.0" fill="#1f2124" opacity="1" font-size="5.8">#</text>
+      <text x="165.0" y="95.0" fill="#212326" opacity="1" font-size="5.8">#</text>
+      <text x="170.0" y="95.0" fill="#3d3f42" opacity="1" font-size="5.8">#</text>
+      <text x="175.0" y="95.0" fill="#707275" opacity="1" font-size="5.8">#</text>
+      <text x="180.0" y="95.0" fill="#636568" opacity="1" font-size="5.8">#</text>
+      <text x="185.0" y="95.0" fill="#a5a7aa" opacity="1" font-size="5.8">+</text>
+      <text x="190.0" y="95.0" fill="#babbc3" opacity="1" font-size="5.8">+</text>
+      <text x="195.0" y="95.0" fill="#545659" opacity="1" font-size="5.8">#</text>
+      <text x="210.0" y="95.0" fill="#adaeb6" opacity="1" font-size="5.8">+</text>
+      <text x="215.0" y="95.0" fill="#66676d" opacity="1" font-size="5.8">#</text>
+      <text x="220.0" y="95.0" fill="#3c3d43" opacity="1" font-size="5.8">#</text>
+      <text x="225.0" y="95.0" fill="#3d3f48" opacity="1" font-size="5.8">#</text>
+      <text x="230.0" y="95.0" fill="#5e6069" opacity="1" font-size="5.8">#</text>
+      <text x="235.0" y="95.0" fill="#818386" opacity="1" font-size="5.8">#</text>
+      <text x="240.0" y="95.0" fill="#b2b4b7" opacity="1" font-size="5.8">+</text>
+      <text x="245.0" y="95.0" fill="#c6c9cc" opacity="1" font-size="5.8">+</text>
+      <text x="250.0" y="95.0" fill="#a1a4a9" opacity="1" font-size="5.8">+</text>
+      <text x="290.0" y="95.0" fill="#4c4b4d" opacity="1" font-size="5.8">#</text>
+      <text x="70.0" y="100.0" fill="#4c4d53" opacity="1" font-size="5.8">#</text>
+      <text x="75.0" y="100.0" fill="#5c5d63" opacity="1" font-size="5.8">#</text>
+      <text x="110.0" y="100.0" fill="#b7b5bc" opacity="1" font-size="5.8">+</text>
+      <text x="115.0" y="100.0" fill="#121417" opacity="1" font-size="5.8">#</text>
+      <text x="120.0" y="100.0" fill="#35373a" opacity="1" font-size="5.8">#</text>
+      <text x="125.0" y="100.0" fill="#7e8083" opacity="1" font-size="5.8">#</text>
+      <text x="130.0" y="100.0" fill="#66686b" opacity="1" font-size="5.8">#</text>
+      <text x="135.0" y="100.0" fill="#76787b" opacity="1" font-size="5.8">#</text>
+      <text x="140.0" y="100.0" fill="#c6c8cb" opacity="1" font-size="5.8">+</text>
+      <text x="145.0" y="100.0" fill="#acaeb1" opacity="1" font-size="5.8">+</text>
+      <text x="150.0" y="100.0" fill="#cacccf" opacity="1" font-size="5.8">+</text>
+      <text x="155.0" y="100.0" fill="#abadb0" opacity="1" font-size="5.8">+</text>
+      <text x="160.0" y="100.0" fill="#8c8e91" opacity="1" font-size="5.8">+</text>
+      <text x="165.0" y="100.0" fill="#85878a" opacity="1" font-size="5.8">#</text>
+      <text x="170.0" y="100.0" fill="#484a4d" opacity="1" font-size="5.8">#</text>
+      <text x="175.0" y="100.0" fill="#a2a4a7" opacity="1" font-size="5.8">+</text>
+      <text x="180.0" y="100.0" fill="#babcbf" opacity="1" font-size="5.8">+</text>
+      <text x="185.0" y="100.0" fill="#c8cacd" opacity="1" font-size="5.8">+</text>
+      <text x="190.0" y="100.0" fill="#bdbec6" opacity="1" font-size="5.8">+</text>
+      <text x="195.0" y="100.0" fill="#919396" opacity="1" font-size="5.8">#</text>
+      <text x="205.0" y="100.0" fill="#b6b8bb" opacity="1" font-size="5.8">+</text>
+      <text x="210.0" y="100.0" fill="#b4b5bd" opacity="1" font-size="5.8">+</text>
+      <text x="215.0" y="100.0" fill="#5b5c62" opacity="1" font-size="5.8">#</text>
+      <text x="220.0" y="100.0" fill="#97989e" opacity="1" font-size="5.8">+</text>
+      <text x="225.0" y="100.0" fill="#a5a7b0" opacity="1" font-size="5.8">+</text>
+      <text x="230.0" y="100.0" fill="#abadb6" opacity="1" font-size="5.8">+</text>
+      <text x="235.0" y="100.0" fill="#898b8e" opacity="1" font-size="5.8">+</text>
+      <text x="240.0" y="100.0" fill="#b5b7ba" opacity="1" font-size="5.8">+</text>
+      <text x="245.0" y="100.0" fill="#bbbfbe" opacity="1" font-size="5.8">+</text>
+      <text x="250.0" y="100.0" fill="#b5b8bb" opacity="1" font-size="5.8">+</text>
+      <text x="255.0" y="100.0" fill="#52555a" opacity="1" font-size="5.8">#</text>
+      <text x="260.0" y="100.0" fill="#7b7d80" opacity="1" font-size="5.8">#</text>
+      <text x="265.0" y="100.0" fill="#66686b" opacity="1" font-size="5.8">#</text>
+      <text x="65.0" y="105.0" fill="#46484b" opacity="1" font-size="5.8">#</text>
+      <text x="70.0" y="105.0" fill="#5d5f62" opacity="1" font-size="5.8">#</text>
+      <text x="75.0" y="105.0" fill="#56585b" opacity="1" font-size="5.8">#</text>
+      <text x="80.0" y="105.0" fill="#545657" opacity="1" font-size="5.8">#</text>
+      <text x="95.0" y="105.0" fill="#4c4e51" opacity="1" font-size="5.8">#</text>
+      <text x="100.0" y="105.0" fill="#7d7f82" opacity="1" font-size="5.8">#</text>
+      <text x="110.0" y="105.0" fill="#acaeaf" opacity="1" font-size="5.8">+</text>
+      <text x="115.0" y="105.0" fill="#b5b7ba" opacity="1" font-size="5.8">+</text>
+      <text x="120.0" y="105.0" fill="#747679" opacity="1" font-size="5.8">#</text>
+      <text x="125.0" y="105.0" fill="#515258" opacity="1" font-size="5.8">#</text>
+      <text x="130.0" y="105.0" fill="#393a40" opacity="1" font-size="5.8">#</text>
+      <text x="135.0" y="105.0" fill="#5b5d60" opacity="1" font-size="5.8">#</text>
+      <text x="140.0" y="105.0" fill="#a4a6a9" opacity="1" font-size="5.8">+</text>
+      <text x="145.0" y="105.0" fill="#c3c5c6" opacity="1" font-size="5.8">+</text>
+      <text x="150.0" y="105.0" fill="#8e9091" opacity="1" font-size="5.8">#</text>
+      <text x="155.0" y="105.0" fill="#585a5b" opacity="1" font-size="5.8">#</text>
+      <text x="160.0" y="105.0" fill="#1a1c1d" opacity="1" font-size="5.8">#</text>
+      <text x="165.0" y="105.0" fill="#0a0c0d" opacity="1" font-size="5.8">#</text>
+      <text x="170.0" y="105.0" fill="#050708" opacity="1" font-size="5.8">#</text>
+      <text x="175.0" y="105.0" fill="#424445" opacity="1" font-size="5.8">#</text>
+      <text x="180.0" y="105.0" fill="#515356" opacity="1" font-size="5.8">#</text>
+      <text x="185.0" y="105.0" fill="#a9abae" opacity="1" font-size="5.8">+</text>
+      <text x="190.0" y="105.0" fill="#c7c9cc" opacity="1" font-size="5.8">+</text>
+      <text x="195.0" y="105.0" fill="#a5a7aa" opacity="1" font-size="5.8">+</text>
+      <text x="200.0" y="105.0" fill="#65676a" opacity="1" font-size="5.8">#</text>
+      <text x="205.0" y="105.0" fill="#26282b" opacity="1" font-size="5.8">#</text>
+      <text x="210.0" y="105.0" fill="#babcbf" opacity="1" font-size="5.8">+</text>
+      <text x="215.0" y="105.0" fill="#595a60" opacity="1" font-size="5.8">#</text>
+      <text x="220.0" y="105.0" fill="#85868c" opacity="1" font-size="5.8">#</text>
+      <text x="225.0" y="105.0" fill="#a6a9ac" opacity="1" font-size="5.8">+</text>
+      <text x="230.0" y="105.0" fill="#7b7e85" opacity="1" font-size="5.8">#</text>
+      <text x="235.0" y="105.0" fill="#6f7279" opacity="1" font-size="5.8">#</text>
+      <text x="240.0" y="105.0" fill="#c0c3ca" opacity="1" font-size="5.8">+</text>
+      <text x="245.0" y="105.0" fill="#acafb4" opacity="1" font-size="5.8">+</text>
+      <text x="250.0" y="105.0" fill="#b3b6bb" opacity="1" font-size="5.8">+</text>
+      <text x="255.0" y="105.0" fill="#4e5156" opacity="1" font-size="5.8">#</text>
+      <text x="260.0" y="105.0" fill="#505255" opacity="1" font-size="5.8">#</text>
+      <text x="280.0" y="105.0" fill="#4c4e51" opacity="1" font-size="5.8">#</text>
+      <text x="70.0" y="110.0" fill="#494b4e" opacity="1" font-size="5.8">#</text>
+      <text x="105.0" y="110.0" fill="#b9bbbc" opacity="1" font-size="5.8">+</text>
+      <text x="110.0" y="110.0" fill="#b2b4b5" opacity="1" font-size="5.8">+</text>
+      <text x="115.0" y="110.0" fill="#414346" opacity="1" font-size="5.8">#</text>
+      <text x="120.0" y="110.0" fill="#c4c6c9" opacity="1" font-size="5.8">+</text>
+      <text x="125.0" y="110.0" fill="#010304" opacity="1" font-size="5.8">#</text>
+      <text x="130.0" y="110.0" fill="#717374" opacity="1" font-size="5.8">#</text>
+      <text x="135.0" y="110.0" fill="#1f2124" opacity="1" font-size="5.8">#</text>
+      <text x="140.0" y="110.0" fill="#636568" opacity="1" font-size="5.8">#</text>
+      <text x="145.0" y="110.0" fill="#d1d3d4" opacity="1" font-size="5.8">+</text>
+      <text x="150.0" y="110.0" fill="#696b6c" opacity="1" font-size="5.8">#</text>
+      <text x="155.0" y="110.0" fill="#c1c3c4" opacity="1" font-size="5.8">+</text>
+      <text x="160.0" y="110.0" fill="#9ea0a1" opacity="1" font-size="5.8">+</text>
+      <text x="165.0" y="110.0" fill="#848687" opacity="1" font-size="5.8">#</text>
+      <text x="170.0" y="110.0" fill="#909293" opacity="1" font-size="5.8">#</text>
+      <text x="175.0" y="110.0" fill="#686a6b" opacity="1" font-size="5.8">#</text>
+      <text x="180.0" y="110.0" fill="#9fa1a4" opacity="1" font-size="5.8">+</text>
+      <text x="185.0" y="110.0" fill="#bdbfc2" opacity="1" font-size="5.8">+</text>
+      <text x="190.0" y="110.0" fill="#c2c4c7" opacity="1" font-size="5.8">+</text>
+      <text x="195.0" y="110.0" fill="#888a8d" opacity="1" font-size="5.8">+</text>
+      <text x="200.0" y="110.0" fill="#909295" opacity="1" font-size="5.8">+</text>
+      <text x="205.0" y="110.0" fill="#45474a" opacity="1" font-size="5.8">#</text>
+      <text x="210.0" y="110.0" fill="#cbcdd0" opacity="1" font-size="5.8">+</text>
+      <text x="215.0" y="110.0" fill="#6e7071" opacity="1" font-size="5.8">#</text>
+      <text x="220.0" y="110.0" fill="#545657" opacity="1" font-size="5.8">#</text>
+      <text x="225.0" y="110.0" fill="#515457" opacity="1" font-size="5.8">#</text>
+      <text x="230.0" y="110.0" fill="#50535a" opacity="1" font-size="5.8">#</text>
+      <text x="235.0" y="110.0" fill="#545661" opacity="1" font-size="5.8">#</text>
+      <text x="240.0" y="110.0" fill="#494b56" opacity="1" font-size="5.8">#</text>
+      <text x="245.0" y="110.0" fill="#4d4f58" opacity="1" font-size="5.8">#</text>
+      <text x="250.0" y="110.0" fill="#8d8f98" opacity="1" font-size="5.8">+</text>
+      <text x="255.0" y="110.0" fill="#7d7f88" opacity="1" font-size="5.8">#</text>
+      <text x="260.0" y="110.0" fill="#72777e" opacity="1" font-size="5.8">#</text>
+      <text x="265.0" y="110.0" fill="#63686f" opacity="1" font-size="5.8">#</text>
+      <text x="270.0" y="110.0" fill="#808285" opacity="1" font-size="5.8">#</text>
+      <text x="290.0" y="110.0" fill="#444345" opacity="1" font-size="5.8">#</text>
+      <text x="105.0" y="115.0" fill="#86888b" opacity="1" font-size="5.8">#</text>
+      <text x="110.0" y="115.0" fill="#c6c8cb" opacity="1" font-size="5.8">+</text>
+      <text x="115.0" y="115.0" fill="#8a8d92" opacity="1" font-size="5.8">#</text>
+      <text x="120.0" y="115.0" fill="#75787d" opacity="1" font-size="5.8">#</text>
+      <text x="125.0" y="115.0" fill="#b7b9bc" opacity="1" font-size="5.8">+</text>
+      <text x="130.0" y="115.0" fill="#57595c" opacity="1" font-size="5.8">#</text>
+      <text x="135.0" y="115.0" fill="#b6b8b9" opacity="1" font-size="5.8">+</text>
+      <text x="140.0" y="115.0" fill="#7a7c7d" opacity="1" font-size="5.8">#</text>
+      <text x="145.0" y="115.0" fill="#d1d3d4" opacity="1" font-size="5.8">+</text>
+      <text x="150.0" y="115.0" fill="#969899" opacity="1" font-size="5.8">+</text>
+      <text x="155.0" y="115.0" fill="#969899" opacity="1" font-size="5.8">+</text>
+      <text x="160.0" y="115.0" fill="#b6b8b9" opacity="1" font-size="5.8">+</text>
+      <text x="165.0" y="115.0" fill="#a0a2a3" opacity="1" font-size="5.8">+</text>
+      <text x="170.0" y="115.0" fill="#b0b2b3" opacity="1" font-size="5.8">+</text>
+      <text x="175.0" y="115.0" fill="#c0c2c3" opacity="1" font-size="5.8">+</text>
+      <text x="180.0" y="115.0" fill="#cdcfd2" opacity="1" font-size="5.8">+</text>
+      <text x="185.0" y="115.0" fill="#c8cacd" opacity="1" font-size="5.8">+</text>
+      <text x="190.0" y="115.0" fill="#ced0d3" opacity="1" font-size="5.8">+</text>
+      <text x="195.0" y="115.0" fill="#9b9da0" opacity="1" font-size="5.8">+</text>
+      <text x="200.0" y="115.0" fill="#ccced1" opacity="1" font-size="5.8">+</text>
+      <text x="205.0" y="115.0" fill="#444649" opacity="1" font-size="5.8">#</text>
+      <text x="210.0" y="115.0" fill="#bcbec1" opacity="1" font-size="5.8">+</text>
+      <text x="215.0" y="115.0" fill="#505356" opacity="1" font-size="5.8">#</text>
+      <text x="220.0" y="115.0" fill="#5c5f66" opacity="1" font-size="5.8">#</text>
+      <text x="225.0" y="115.0" fill="#5d5f68" opacity="1" font-size="5.8">#</text>
+      <text x="230.0" y="115.0" fill="#5f616a" opacity="1" font-size="5.8">#</text>
+      <text x="235.0" y="115.0" fill="#65666e" opacity="1" font-size="5.8">#</text>
+      <text x="240.0" y="115.0" fill="#494a52" opacity="1" font-size="5.8">#</text>
+      <text x="245.0" y="115.0" fill="#74767f" opacity="1" font-size="5.8">#</text>
+      <text x="250.0" y="115.0" fill="#9fa1aa" opacity="1" font-size="5.8">+</text>
+      <text x="255.0" y="115.0" fill="#9b9da6" opacity="1" font-size="5.8">+</text>
+      <text x="260.0" y="115.0" fill="#4b4b55" opacity="1" font-size="5.8">#</text>
+      <text x="265.0" y="115.0" fill="#7d7d87" opacity="1" font-size="5.8">#</text>
+      <text x="270.0" y="115.0" fill="#7f8086" opacity="1" font-size="5.8">+</text>
+      <text x="275.0" y="115.0" fill="#73747a" opacity="1" font-size="5.8">#</text>
+      <text x="280.0" y="115.0" fill="#6a6b71" opacity="1" font-size="5.8">#</text>
+      <text x="290.0" y="115.0" fill="#4e5053" opacity="1" font-size="5.8">#</text>
+      <text x="300.0" y="115.0" fill="#47494c" opacity="1" font-size="5.8">#</text>
+      <text x="10.0" y="120.0" fill="#4e4d4f" opacity="1" font-size="5.8">#</text>
+      <text x="100.0" y="120.0" fill="#b1b3b4" opacity="1" font-size="5.8">+</text>
+      <text x="105.0" y="120.0" fill="#686a6d" opacity="1" font-size="5.8">#</text>
+      <text x="110.0" y="120.0" fill="#d1d3d6" opacity="1" font-size="5.8">+</text>
+      <text x="115.0" y="120.0" fill="#b1b4b9" opacity="1" font-size="5.8">+</text>
+      <text x="120.0" y="120.0" fill="#a1a4a9" opacity="1" font-size="5.8">+</text>
+      <text x="125.0" y="120.0" fill="#b3b5b8" opacity="1" font-size="5.8">+</text>
+      <text x="130.0" y="120.0" fill="#babcbf" opacity="1" font-size="5.8">+</text>
+      <text x="135.0" y="120.0" fill="#bbbdbe" opacity="1" font-size="5.8">+</text>
+      <text x="140.0" y="120.0" fill="#797b7c" opacity="1" font-size="5.8">#</text>
+      <text x="145.0" y="120.0" fill="#c8cacb" opacity="1" font-size="5.8">+</text>
+      <text x="150.0" y="120.0" fill="#a9abac" opacity="1" font-size="5.8">+</text>
+      <text x="155.0" y="120.0" fill="#babcbd" opacity="1" font-size="5.8">+</text>
+      <text x="160.0" y="120.0" fill="#cacccd" opacity="1" font-size="5.8">+</text>
+      <text x="165.0" y="120.0" fill="#cbcdce" opacity="1" font-size="5.8">+</text>
+      <text x="170.0" y="120.0" fill="#cccecf" opacity="1" font-size="5.8">+</text>
+      <text x="175.0" y="120.0" fill="#ced0d1" opacity="1" font-size="5.8">+</text>
+      <text x="180.0" y="120.0" fill="#d0d2d5" opacity="1" font-size="5.8">+</text>
+      <text x="185.0" y="120.0" fill="#cdcfd2" opacity="1" font-size="5.8">+</text>
+      <text x="190.0" y="120.0" fill="#c6c8cb" opacity="1" font-size="5.8">+</text>
+      <text x="195.0" y="120.0" fill="#c5c7ca" opacity="1" font-size="5.8">+</text>
+      <text x="200.0" y="120.0" fill="#afb1b4" opacity="1" font-size="5.8">+</text>
+      <text x="205.0" y="120.0" fill="#ced0d3" opacity="1" font-size="5.8">+</text>
+      <text x="210.0" y="120.0" fill="#87898c" opacity="1" font-size="5.8">#</text>
+      <text x="215.0" y="120.0" fill="#72757c" opacity="1" font-size="5.8">#</text>
+      <text x="220.0" y="120.0" fill="#696b76" opacity="1" font-size="5.8">#</text>
+      <text x="225.0" y="120.0" fill="#72747d" opacity="1" font-size="5.8">#</text>
+      <text x="230.0" y="120.0" fill="#757780" opacity="1" font-size="5.8">#</text>
+      <text x="235.0" y="120.0" fill="#585a5d" opacity="1" font-size="5.8">#</text>
+      <text x="240.0" y="120.0" fill="#3d3f42" opacity="1" font-size="5.8">#</text>
+      <text x="245.0" y="120.0" fill="#777982" opacity="1" font-size="5.8">#</text>
+      <text x="250.0" y="120.0" fill="#6c6e77" opacity="1" font-size="5.8">#</text>
+      <text x="255.0" y="120.0" fill="#8d8f98" opacity="1" font-size="5.8">+</text>
+      <text x="265.0" y="120.0" fill="#58595f" opacity="1" font-size="5.8">#</text>
+      <text x="270.0" y="120.0" fill="#494a50" opacity="1" font-size="5.8">#</text>
+      <text x="105.0" y="125.0" fill="#5c5e61" opacity="1" font-size="5.8">#</text>
+      <text x="110.0" y="125.0" fill="#c4c6c9" opacity="1" font-size="5.8">+</text>
+      <text x="115.0" y="125.0" fill="#c3c5c8" opacity="1" font-size="5.8">+</text>
+      <text x="120.0" y="125.0" fill="#c4c6c9" opacity="1" font-size="5.8">+</text>
+      <text x="125.0" y="125.0" fill="#babcbf" opacity="1" font-size="5.8">+</text>
+      <text x="130.0" y="125.0" fill="#cacccf" opacity="1" font-size="5.8">+</text>
+      <text x="135.0" y="125.0" fill="#c0c2c3" opacity="1" font-size="5.8">+</text>
+      <text x="140.0" y="125.0" fill="#656768" opacity="1" font-size="5.8">#</text>
+      <text x="145.0" y="125.0" fill="#ced0d1" opacity="1" font-size="5.8">+</text>
+      <text x="150.0" y="125.0" fill="#b8babb" opacity="1" font-size="5.8">+</text>
+      <text x="155.0" y="125.0" fill="#acaeaf" opacity="1" font-size="5.8">+</text>
+      <text x="160.0" y="125.0" fill="#c5c7c8" opacity="1" font-size="5.8">+</text>
+      <text x="165.0" y="125.0" fill="#ced0d1" opacity="1" font-size="5.8">+</text>
+      <text x="170.0" y="125.0" fill="#ced0d1" opacity="1" font-size="5.8">+</text>
+      <text x="175.0" y="125.0" fill="#cccecf" opacity="1" font-size="5.8">+</text>
+      <text x="180.0" y="125.0" fill="#cfd1d2" opacity="1" font-size="5.8">+</text>
+      <text x="185.0" y="125.0" fill="#cdcfd0" opacity="1" font-size="5.8">+</text>
+      <text x="190.0" y="125.0" fill="#aeb0b1" opacity="1" font-size="5.8">+</text>
+      <text x="195.0" y="125.0" fill="#8a8c8d" opacity="1" font-size="5.8">+</text>
+      <text x="200.0" y="125.0" fill="#b6b8b9" opacity="1" font-size="5.8">+</text>
+      <text x="205.0" y="125.0" fill="#9d9fa0" opacity="1" font-size="5.8">#</text>
+      <text x="215.0" y="125.0" fill="#7a7c85" opacity="1" font-size="5.8">#</text>
+      <text x="220.0" y="125.0" fill="#9597a0" opacity="1" font-size="5.8">+</text>
+      <text x="225.0" y="125.0" fill="#898b94" opacity="1" font-size="5.8">+</text>
+      <text x="230.0" y="125.0" fill="#9a9ca5" opacity="1" font-size="5.8">+</text>
+      <text x="235.0" y="125.0" fill="#8b8c94" opacity="1" font-size="5.8">+</text>
+      <text x="240.0" y="125.0" fill="#747679" opacity="1" font-size="5.8">#</text>
+      <text x="60.0" y="130.0" fill="#65676a" opacity="1" font-size="5.8">#</text>
+      <text x="70.0" y="130.0" fill="#66686b" opacity="1" font-size="5.8">#</text>
+      <text x="105.0" y="130.0" fill="#a1a3a6" opacity="1" font-size="5.8">+</text>
+      <text x="115.0" y="130.0" fill="#cacccf" opacity="1" font-size="5.8">+</text>
+      <text x="120.0" y="130.0" fill="#c6c8cb" opacity="1" font-size="5.8">+</text>
+      <text x="125.0" y="130.0" fill="#cacccf" opacity="1" font-size="5.8">+</text>
+      <text x="130.0" y="130.0" fill="#cacccf" opacity="1" font-size="5.8">+</text>
+      <text x="135.0" y="130.0" fill="#babcbd" opacity="1" font-size="5.8">+</text>
+      <text x="140.0" y="130.0" fill="#969899" opacity="1" font-size="5.8">+</text>
+      <text x="145.0" y="130.0" fill="#cacccd" opacity="1" font-size="5.8">+</text>
+      <text x="150.0" y="130.0" fill="#c3c5c6" opacity="1" font-size="5.8">+</text>
+      <text x="155.0" y="130.0" fill="#a8aaab" opacity="1" font-size="5.8">+</text>
+      <text x="160.0" y="130.0" fill="#9c9e9f" opacity="1" font-size="5.8">+</text>
+      <text x="165.0" y="130.0" fill="#cdcfd0" opacity="1" font-size="5.8">+</text>
+      <text x="170.0" y="130.0" fill="#ced0d1" opacity="1" font-size="5.8">+</text>
+      <text x="175.0" y="130.0" fill="#c3c5c6" opacity="1" font-size="5.8">+</text>
+      <text x="180.0" y="130.0" fill="#d0d2d3" opacity="1" font-size="5.8">+</text>
+      <text x="185.0" y="130.0" fill="#c5c7c8" opacity="1" font-size="5.8">+</text>
+      <text x="190.0" y="130.0" fill="#969899" opacity="1" font-size="5.8">+</text>
+      <text x="195.0" y="130.0" fill="#c8cacb" opacity="1" font-size="5.8">+</text>
+      <text x="215.0" y="130.0" fill="#90929b" opacity="1" font-size="5.8">+</text>
+      <text x="220.0" y="130.0" fill="#a1a3ac" opacity="1" font-size="5.8">+</text>
+      <text x="225.0" y="130.0" fill="#8b8d96" opacity="1" font-size="5.8">+</text>
+      <text x="230.0" y="130.0" fill="#6c6e77" opacity="1" font-size="5.8">#</text>
+      <text x="235.0" y="130.0" fill="#5b5c64" opacity="1" font-size="5.8">#</text>
+      <text x="240.0" y="130.0" fill="#5f6164" opacity="1" font-size="5.8">#</text>
+      <text x="75.0" y="135.0" fill="#85878a" opacity="1" font-size="5.8">#</text>
+      <text x="80.0" y="135.0" fill="#717479" opacity="1" font-size="5.8">#</text>
+      <text x="85.0" y="135.0" fill="#575a5f" opacity="1" font-size="5.8">#</text>
+      <text x="90.0" y="135.0" fill="#535558" opacity="1" font-size="5.8">#</text>
+      <text x="95.0" y="135.0" fill="#5c5e61" opacity="1" font-size="5.8">#</text>
+      <text x="100.0" y="135.0" fill="#515356" opacity="1" font-size="5.8">#</text>
+      <text x="105.0" y="135.0" fill="#535558" opacity="1" font-size="5.8">#</text>
+      <text x="115.0" y="135.0" fill="#a4a6a9" opacity="1" font-size="5.8">+</text>
+      <text x="120.0" y="135.0" fill="#b7b9bc" opacity="1" font-size="5.8">+</text>
+      <text x="125.0" y="135.0" fill="#cbcdce" opacity="1" font-size="5.8">+</text>
+      <text x="130.0" y="135.0" fill="#cacccd" opacity="1" font-size="5.8">+</text>
+      <text x="135.0" y="135.0" fill="#787a7b" opacity="1" font-size="5.8">#</text>
+      <text x="140.0" y="135.0" fill="#808283" opacity="1" font-size="5.8">#</text>
+      <text x="145.0" y="135.0" fill="#b9bbbc" opacity="1" font-size="5.8">+</text>
+      <text x="150.0" y="135.0" fill="#6b6d6e" opacity="1" font-size="5.8">#</text>
+      <text x="155.0" y="135.0" fill="#262829" opacity="1" font-size="5.8">#</text>
+      <text x="160.0" y="135.0" fill="#a4a6a7" opacity="1" font-size="5.8">+</text>
+      <text x="165.0" y="135.0" fill="#c8cacb" opacity="1" font-size="5.8">+</text>
+      <text x="170.0" y="135.0" fill="#c9cbcc" opacity="1" font-size="5.8">+</text>
+      <text x="175.0" y="135.0" fill="#c1c3c4" opacity="1" font-size="5.8">+</text>
+      <text x="180.0" y="135.0" fill="#bcbebf" opacity="1" font-size="5.8">+</text>
+      <text x="185.0" y="135.0" fill="#aaacad" opacity="1" font-size="5.8">+</text>
+      <text x="190.0" y="135.0" fill="#9b9a9c" opacity="1" font-size="5.8">+</text>
+      <text x="215.0" y="135.0" fill="#8f9096" opacity="1" font-size="5.8">+</text>
+      <text x="220.0" y="135.0" fill="#85858f" opacity="1" font-size="5.8">+</text>
+      <text x="225.0" y="135.0" fill="#909398" opacity="1" font-size="5.8">+</text>
+      <text x="230.0" y="135.0" fill="#9a9da2" opacity="1" font-size="5.8">+</text>
+      <text x="235.0" y="135.0" fill="#93949c" opacity="1" font-size="5.8">+</text>
+      <text x="70.0" y="140.0" fill="#d8dadd" opacity="1" font-size="5.8">+</text>
+      <text x="75.0" y="140.0" fill="#adafb2" opacity="1" font-size="5.8">+</text>
+      <text x="80.0" y="140.0" fill="#b1b4b9" opacity="1" font-size="5.8">+</text>
+      <text x="85.0" y="140.0" fill="#b7babf" opacity="1" font-size="5.8">+</text>
+      <text x="90.0" y="140.0" fill="#c5c7ca" opacity="1" font-size="5.8">+</text>
+      <text x="95.0" y="140.0" fill="#525457" opacity="1" font-size="5.8">#</text>
+      <text x="100.0" y="140.0" fill="#e0e2e5" opacity="1" font-size="5.8">+</text>
+      <text x="105.0" y="140.0" fill="#727477" opacity="1" font-size="5.8">#</text>
+      <text x="115.0" y="140.0" fill="#717376" opacity="1" font-size="5.8">#</text>
+      <text x="120.0" y="140.0" fill="#a7a9ac" opacity="1" font-size="5.8">+</text>
+      <text x="125.0" y="140.0" fill="#bec0c1" opacity="1" font-size="5.8">+</text>
+      <text x="130.0" y="140.0" fill="#c7c9ca" opacity="1" font-size="5.8">+</text>
+      <text x="135.0" y="140.0" fill="#c6c8c9" opacity="1" font-size="5.8">+</text>
+      <text x="140.0" y="140.0" fill="#c7c9ca" opacity="1" font-size="5.8">+</text>
+      <text x="145.0" y="140.0" fill="#b3b5b6" opacity="1" font-size="5.8">+</text>
+      <text x="150.0" y="140.0" fill="#c4c6c7" opacity="1" font-size="5.8">+</text>
+      <text x="155.0" y="140.0" fill="#c6c8c9" opacity="1" font-size="5.8">+</text>
+      <text x="160.0" y="140.0" fill="#c5c7c8" opacity="1" font-size="5.8">+</text>
+      <text x="165.0" y="140.0" fill="#cbcdce" opacity="1" font-size="5.8">+</text>
+      <text x="170.0" y="140.0" fill="#bbbdbe" opacity="1" font-size="5.8">+</text>
+      <text x="175.0" y="140.0" fill="#babcbd" opacity="1" font-size="5.8">+</text>
+      <text x="180.0" y="140.0" fill="#b3b5b6" opacity="1" font-size="5.8">+</text>
+      <text x="185.0" y="140.0" fill="#b2b4b5" opacity="1" font-size="5.8">+</text>
+      <text x="190.0" y="140.0" fill="#a5a4a6" opacity="1" font-size="5.8">+</text>
+      <text x="215.0" y="140.0" fill="#8a8c8d" opacity="1" font-size="5.8">#</text>
+      <text x="220.0" y="140.0" fill="#a0a1a7" opacity="1" font-size="5.8">+</text>
+      <text x="225.0" y="140.0" fill="#a8abb0" opacity="1" font-size="5.8">+</text>
+      <text x="230.0" y="140.0" fill="#b3b6bb" opacity="1" font-size="5.8">+</text>
+      <text x="235.0" y="140.0" fill="#b0b1b9" opacity="1" font-size="5.8">+</text>
+      <text x="260.0" y="140.0" fill="#8e8f95" opacity="1" font-size="5.8">+</text>
+      <text x="60.0" y="145.0" fill="#7d8085" opacity="1" font-size="5.8">#</text>
+      <text x="65.0" y="145.0" fill="#6c6f74" opacity="1" font-size="5.8">#</text>
+      <text x="70.0" y="145.0" fill="#b8babd" opacity="1" font-size="5.8">+</text>
+      <text x="75.0" y="145.0" fill="#414346" opacity="1" font-size="5.8">#</text>
+      <text x="80.0" y="145.0" fill="#242629" opacity="1" font-size="5.8">#</text>
+      <text x="85.0" y="145.0" fill="#232528" opacity="1" font-size="5.8">#</text>
+      <text x="90.0" y="145.0" fill="#818386" opacity="1" font-size="5.8">#</text>
+      <text x="95.0" y="145.0" fill="#c6c8cb" opacity="1" font-size="5.8">+</text>
+      <text x="100.0" y="145.0" fill="#a4a6a9" opacity="1" font-size="5.8">+</text>
+      <text x="105.0" y="145.0" fill="#a7a9aa" opacity="1" font-size="5.8">+</text>
+      <text x="120.0" y="145.0" fill="#aeadaf" opacity="1" font-size="5.8">+</text>
+      <text x="125.0" y="145.0" fill="#a9abac" opacity="1" font-size="5.8">+</text>
+      <text x="130.0" y="145.0" fill="#c4c6c7" opacity="1" font-size="5.8">+</text>
+      <text x="135.0" y="145.0" fill="#a8a7a9" opacity="1" font-size="5.8">+</text>
+      <text x="140.0" y="145.0" fill="#b2b1b3" opacity="1" font-size="5.8">+</text>
+      <text x="145.0" y="145.0" fill="#b8b7b9" opacity="1" font-size="5.8">+</text>
+      <text x="150.0" y="145.0" fill="#a6a5a7" opacity="1" font-size="5.8">+</text>
+      <text x="155.0" y="145.0" fill="#989799" opacity="1" font-size="5.8">+</text>
+      <text x="160.0" y="145.0" fill="#b9b9b9" opacity="1" font-size="5.8">+</text>
+      <text x="165.0" y="145.0" fill="#bbbbbb" opacity="1" font-size="5.8">+</text>
+      <text x="170.0" y="145.0" fill="#252728" opacity="1" font-size="5.8">#</text>
+      <text x="175.0" y="145.0" fill="#babcbd" opacity="1" font-size="5.8">+</text>
+      <text x="180.0" y="145.0" fill="#b7b9ba" opacity="1" font-size="5.8">+</text>
+      <text x="185.0" y="145.0" fill="#dbddde" opacity="1" font-size="5.8">+</text>
+      <text x="190.0" y="145.0" fill="#aeadaf" opacity="1" font-size="5.8">+</text>
+      <text x="220.0" y="145.0" fill="#8e8d8f" opacity="1" font-size="5.8">#</text>
+      <text x="225.0" y="145.0" fill="#95969c" opacity="1" font-size="5.8">+</text>
+      <text x="230.0" y="145.0" fill="#a6a6b0" opacity="1" font-size="5.8">+</text>
+      <text x="235.0" y="145.0" fill="#a6a6b0" opacity="1" font-size="5.8">+</text>
+      <text x="55.0" y="150.0" fill="#7e7f87" opacity="1" font-size="5.8">#</text>
+      <text x="60.0" y="150.0" fill="#989ba0" opacity="1" font-size="5.8">+</text>
+      <text x="65.0" y="150.0" fill="#6f7277" opacity="1" font-size="5.8">#</text>
+      <text x="70.0" y="150.0" fill="#343639" opacity="1" font-size="5.8">#</text>
+      <text x="75.0" y="150.0" fill="#b7b9bc" opacity="1" font-size="5.8">+</text>
+      <text x="80.0" y="150.0" fill="#c5c7ca" opacity="1" font-size="5.8">+</text>
+      <text x="85.0" y="150.0" fill="#c1c3c6" opacity="1" font-size="5.8">+</text>
+      <text x="90.0" y="150.0" fill="#ccced1" opacity="1" font-size="5.8">+</text>
+      <text x="95.0" y="150.0" fill="#3f4144" opacity="1" font-size="5.8">#</text>
+      <text x="100.0" y="150.0" fill="#96989b" opacity="1" font-size="5.8">+</text>
+      <text x="105.0" y="150.0" fill="#97999a" opacity="1" font-size="5.8">+</text>
+      <text x="120.0" y="150.0" fill="#504f51" opacity="1" font-size="5.8">#</text>
+      <text x="125.0" y="150.0" fill="#b5b7b8" opacity="1" font-size="5.8">+</text>
+      <text x="130.0" y="150.0" fill="#505253" opacity="1" font-size="5.8">#</text>
+      <text x="135.0" y="150.0" fill="#535254" opacity="1" font-size="5.8">#</text>
+      <text x="140.0" y="150.0" fill="#7a797b" opacity="1" font-size="5.8">#</text>
+      <text x="145.0" y="150.0" fill="#8f8e90" opacity="1" font-size="5.8">+</text>
+      <text x="150.0" y="150.0" fill="#807f81" opacity="1" font-size="5.8">+</text>
+      <text x="155.0" y="150.0" fill="#757476" opacity="1" font-size="5.8">#</text>
+      <text x="160.0" y="150.0" fill="#525252" opacity="1" font-size="5.8">#</text>
+      <text x="165.0" y="150.0" fill="#5a5a5a" opacity="1" font-size="5.8">#</text>
+      <text x="170.0" y="150.0" fill="#cfd1d2" opacity="1" font-size="5.8">+</text>
+      <text x="175.0" y="150.0" fill="#c7c9ca" opacity="1" font-size="5.8">+</text>
+      <text x="180.0" y="150.0" fill="#c2c4c5" opacity="1" font-size="5.8">+</text>
+      <text x="185.0" y="150.0" fill="#929495" opacity="1" font-size="5.8">+</text>
+      <text x="190.0" y="150.0" fill="#969597" opacity="1" font-size="5.8">+</text>
+      <text x="230.0" y="150.0" fill="#8e8f97" opacity="1" font-size="5.8">#</text>
+      <text x="235.0" y="150.0" fill="#909199" opacity="1" font-size="5.8">#</text>
+      <text x="50.0" y="155.0" fill="#5c5d65" opacity="1" font-size="5.8">#</text>
+      <text x="55.0" y="155.0" fill="#9696a0" opacity="1" font-size="5.8">+</text>
+      <text x="60.0" y="155.0" fill="#adb0b5" opacity="1" font-size="5.8">+</text>
+      <text x="65.0" y="155.0" fill="#b9bcc1" opacity="1" font-size="5.8">+</text>
+      <text x="70.0" y="155.0" fill="#bfc1c4" opacity="1" font-size="5.8">+</text>
+      <text x="75.0" y="155.0" fill="#c3c5c8" opacity="1" font-size="5.8">+</text>
+      <text x="80.0" y="155.0" fill="#b8babd" opacity="1" font-size="5.8">+</text>
+      <text x="85.0" y="155.0" fill="#bdbfc2" opacity="1" font-size="5.8">+</text>
+      <text x="90.0" y="155.0" fill="#c0c2c5" opacity="1" font-size="5.8">+</text>
+      <text x="95.0" y="155.0" fill="#cdcfd2" opacity="1" font-size="5.8">+</text>
+      <text x="100.0" y="155.0" fill="#afb1b4" opacity="1" font-size="5.8">+</text>
+      <text x="105.0" y="155.0" fill="#b2b4b5" opacity="1" font-size="5.8">+</text>
+      <text x="110.0" y="155.0" fill="#434545" opacity="1" font-size="5.8">#</text>
+      <text x="125.0" y="155.0" fill="#8f9192" opacity="1" font-size="5.8">#</text>
+      <text x="130.0" y="155.0" fill="#c9cbcc" opacity="1" font-size="5.8">+</text>
+      <text x="135.0" y="155.0" fill="#b0afb1" opacity="1" font-size="5.8">+</text>
+      <text x="140.0" y="155.0" fill="#605f61" opacity="1" font-size="5.8">#</text>
+      <text x="145.0" y="155.0" fill="#b0afb1" opacity="1" font-size="5.8">+</text>
+      <text x="150.0" y="155.0" fill="#bbbabc" opacity="1" font-size="5.8">+</text>
+      <text x="155.0" y="155.0" fill="#919092" opacity="1" font-size="5.8">+</text>
+      <text x="160.0" y="155.0" fill="#5d5d5d" opacity="1" font-size="5.8">#</text>
+      <text x="165.0" y="155.0" fill="#bababa" opacity="1" font-size="5.8">+</text>
+      <text x="170.0" y="155.0" fill="#c7c9ca" opacity="1" font-size="5.8">+</text>
+      <text x="175.0" y="155.0" fill="#c6c8c9" opacity="1" font-size="5.8">+</text>
+      <text x="180.0" y="155.0" fill="#afb1b2" opacity="1" font-size="5.8">+</text>
+      <text x="185.0" y="155.0" fill="#919394" opacity="1" font-size="5.8">+</text>
+      <text x="190.0" y="155.0" fill="#908f91" opacity="1" font-size="5.8">+</text>
+      <text x="50.0" y="160.0" fill="#76797e" opacity="1" font-size="5.8">#</text>
+      <text x="55.0" y="160.0" fill="#abaeb3" opacity="1" font-size="5.8">+</text>
+      <text x="60.0" y="160.0" fill="#8c8f92" opacity="1" font-size="5.8">+</text>
+      <text x="65.0" y="160.0" fill="#bcbfc2" opacity="1" font-size="5.8">+</text>
+      <text x="70.0" y="160.0" fill="#6c6f72" opacity="1" font-size="5.8">#</text>
+      <text x="75.0" y="160.0" fill="#a0a3a6" opacity="1" font-size="5.8">+</text>
+      <text x="80.0" y="160.0" fill="#cdcfd2" opacity="1" font-size="5.8">+</text>
+      <text x="85.0" y="160.0" fill="#c6c8cb" opacity="1" font-size="5.8">+</text>
+      <text x="90.0" y="160.0" fill="#969899" opacity="1" font-size="5.8">+</text>
+      <text x="95.0" y="160.0" fill="#515354" opacity="1" font-size="5.8">#</text>
+      <text x="100.0" y="160.0" fill="#3d3f40" opacity="1" font-size="5.8">#</text>
+      <text x="105.0" y="160.0" fill="#d2d4d5" opacity="1" font-size="5.8">+</text>
+      <text x="110.0" y="160.0" fill="#c1c3c4" opacity="1" font-size="5.8">+</text>
+      <text x="130.0" y="160.0" fill="#a8a7a9" opacity="1" font-size="5.8">+</text>
+      <text x="135.0" y="160.0" fill="#babcbd" opacity="1" font-size="5.8">+</text>
+      <text x="140.0" y="160.0" fill="#c9cbcc" opacity="1" font-size="5.8">+</text>
+      <text x="145.0" y="160.0" fill="#a9a8aa" opacity="1" font-size="5.8">+</text>
+      <text x="150.0" y="160.0" fill="#8b8a8c" opacity="1" font-size="5.8">+</text>
+      <text x="155.0" y="160.0" fill="#a5a4a6" opacity="1" font-size="5.8">+</text>
+      <text x="160.0" y="160.0" fill="#c5c7c8" opacity="1" font-size="5.8">+</text>
+      <text x="165.0" y="160.0" fill="#cacccd" opacity="1" font-size="5.8">+</text>
+      <text x="170.0" y="160.0" fill="#c7c9ca" opacity="1" font-size="5.8">+</text>
+      <text x="175.0" y="160.0" fill="#b4b6b7" opacity="1" font-size="5.8">+</text>
+      <text x="180.0" y="160.0" fill="#747677" opacity="1" font-size="5.8">#</text>
+      <text x="185.0" y="160.0" fill="#a8aaab" opacity="1" font-size="5.8">+</text>
+      <text x="190.0" y="160.0" fill="#bcbbbd" opacity="1" font-size="5.8">+</text>
+      <text x="10.0" y="165.0" fill="#5c5e61" opacity="1" font-size="5.8">#</text>
+      <text x="15.0" y="165.0" fill="#484a4b" opacity="1" font-size="5.8">#</text>
+      <text x="50.0" y="165.0" fill="#989ba0" opacity="1" font-size="5.8">+</text>
+      <text x="55.0" y="165.0" fill="#b7babf" opacity="1" font-size="5.8">+</text>
+      <text x="60.0" y="165.0" fill="#b8bbbe" opacity="1" font-size="5.8">+</text>
+      <text x="65.0" y="165.0" fill="#a8abae" opacity="1" font-size="5.8">+</text>
+      <text x="70.0" y="165.0" fill="#b9bcbf" opacity="1" font-size="5.8">+</text>
+      <text x="75.0" y="165.0" fill="#c1c4c7" opacity="1" font-size="5.8">+</text>
+      <text x="80.0" y="165.0" fill="#babcbf" opacity="1" font-size="5.8">+</text>
+      <text x="85.0" y="165.0" fill="#c6c8cb" opacity="1" font-size="5.8">+</text>
+      <text x="90.0" y="165.0" fill="#c1c3c4" opacity="1" font-size="5.8">+</text>
+      <text x="95.0" y="165.0" fill="#cacccd" opacity="1" font-size="5.8">+</text>
+      <text x="100.0" y="165.0" fill="#adafb0" opacity="1" font-size="5.8">+</text>
+      <text x="120.0" y="165.0" fill="#4c4b4d" opacity="1" font-size="5.8">#</text>
+      <text x="135.0" y="165.0" fill="#a8aaab" opacity="1" font-size="5.8">+</text>
+      <text x="140.0" y="165.0" fill="#c2c4c5" opacity="1" font-size="5.8">+</text>
+      <text x="145.0" y="165.0" fill="#cdccce" opacity="1" font-size="5.8">+</text>
+      <text x="150.0" y="165.0" fill="#cbcacc" opacity="1" font-size="5.8">+</text>
+      <text x="155.0" y="165.0" fill="#cfced0" opacity="1" font-size="5.8">+</text>
+      <text x="160.0" y="165.0" fill="#d0d2d3" opacity="1" font-size="5.8">+</text>
+      <text x="165.0" y="165.0" fill="#cbcdce" opacity="1" font-size="5.8">+</text>
+      <text x="170.0" y="165.0" fill="#c0c2c3" opacity="1" font-size="5.8">+</text>
+      <text x="175.0" y="165.0" fill="#7d7f80" opacity="1" font-size="5.8">#</text>
+      <text x="180.0" y="165.0" fill="#a8aaab" opacity="1" font-size="5.8">+</text>
+      <text x="185.0" y="165.0" fill="#b3b5b6" opacity="1" font-size="5.8">+</text>
+      <text x="190.0" y="165.0" fill="#b4b3b5" opacity="1" font-size="5.8">+</text>
+      <text x="0.0" y="170.0" fill="#424447" opacity="1" font-size="5.8">#</text>
+      <text x="5.0" y="170.0" fill="#434548" opacity="1" font-size="5.8">#</text>
+      <text x="40.0" y="170.0" fill="#54555b" opacity="1" font-size="5.8">#</text>
+      <text x="50.0" y="170.0" fill="#6a6b71" opacity="1" font-size="5.8">#</text>
+      <text x="55.0" y="170.0" fill="#a2a3a9" opacity="1" font-size="5.8">+</text>
+      <text x="60.0" y="170.0" fill="#b7babd" opacity="1" font-size="5.8">+</text>
+      <text x="65.0" y="170.0" fill="#c1c4c7" opacity="1" font-size="5.8">+</text>
+      <text x="70.0" y="170.0" fill="#bcbfc2" opacity="1" font-size="5.8">+</text>
+      <text x="75.0" y="170.0" fill="#d4d7da" opacity="1" font-size="5.8">+</text>
+      <text x="80.0" y="170.0" fill="#5a5d60" opacity="1" font-size="5.8">#</text>
+      <text x="85.0" y="170.0" fill="#7c7f82" opacity="1" font-size="5.8">#</text>
+      <text x="90.0" y="170.0" fill="#37393c" opacity="1" font-size="5.8">#</text>
+      <text x="95.0" y="170.0" fill="#acaeb1" opacity="1" font-size="5.8">+</text>
+      <text x="100.0" y="170.0" fill="#ccced1" opacity="1" font-size="5.8">+</text>
+      <text x="105.0" y="170.0" fill="#b9bbbc" opacity="1" font-size="5.8">+</text>
+      <text x="120.0" y="170.0" fill="#9e9d9f" opacity="1" font-size="5.8">+</text>
+      <text x="135.0" y="170.0" fill="#a5a5a5" opacity="1" font-size="5.8">+</text>
+      <text x="140.0" y="170.0" fill="#8a8a8a" opacity="1" font-size="5.8">+</text>
+      <text x="145.0" y="170.0" fill="#b8b8b8" opacity="1" font-size="5.8">+</text>
+      <text x="150.0" y="170.0" fill="#bdbdbd" opacity="1" font-size="5.8">+</text>
+      <text x="155.0" y="170.0" fill="#b8b8b8" opacity="1" font-size="5.8">+</text>
+      <text x="160.0" y="170.0" fill="#c6c6c6" opacity="1" font-size="5.8">+</text>
+      <text x="165.0" y="170.0" fill="#aaaaaa" opacity="1" font-size="5.8">+</text>
+      <text x="170.0" y="170.0" fill="#2e2e2e" opacity="1" font-size="5.8">#</text>
+      <text x="175.0" y="170.0" fill="#a5a5a5" opacity="1" font-size="5.8">+</text>
+      <text x="180.0" y="170.0" fill="#b9bbbc" opacity="1" font-size="5.8">+</text>
+      <text x="185.0" y="170.0" fill="#b3b5b6" opacity="1" font-size="5.8">+</text>
+      <text x="190.0" y="170.0" fill="#989799" opacity="1" font-size="5.8">+</text>
+      <text x="195.0" y="170.0" fill="#7f7e80" opacity="1" font-size="5.8">#</text>
+      <text x="25.0" y="175.0" fill="#75777a" opacity="1" font-size="5.8">#</text>
+      <text x="40.0" y="175.0" fill="#47484e" opacity="1" font-size="5.8">#</text>
+      <text x="45.0" y="175.0" fill="#64656b" opacity="1" font-size="5.8">#</text>
+      <text x="50.0" y="175.0" fill="#6a6b71" opacity="1" font-size="5.8">#</text>
+      <text x="55.0" y="175.0" fill="#d8d9df" opacity="1" font-size="5.8">+</text>
+      <text x="60.0" y="175.0" fill="#b7babd" opacity="1" font-size="5.8">+</text>
+      <text x="65.0" y="175.0" fill="#bbbec1" opacity="1" font-size="5.8">+</text>
+      <text x="70.0" y="175.0" fill="#8f9295" opacity="1" font-size="5.8">+</text>
+      <text x="75.0" y="175.0" fill="#b1b4b7" opacity="1" font-size="5.8">+</text>
+      <text x="80.0" y="175.0" fill="#c3c6c9" opacity="1" font-size="5.8">+</text>
+      <text x="85.0" y="175.0" fill="#b6b9bc" opacity="1" font-size="5.8">+</text>
+      <text x="90.0" y="175.0" fill="#808285" opacity="1" font-size="5.8">#</text>
+      <text x="100.0" y="175.0" fill="#5a5c5f" opacity="1" font-size="5.8">#</text>
+      <text x="105.0" y="175.0" fill="#bfc1c2" opacity="1" font-size="5.8">+</text>
+      <text x="110.0" y="175.0" fill="#707273" opacity="1" font-size="5.8">#</text>
+      <text x="135.0" y="175.0" fill="#7a7a7a" opacity="1" font-size="5.8">#</text>
+      <text x="140.0" y="175.0" fill="#acacac" opacity="1" font-size="5.8">+</text>
+      <text x="145.0" y="175.0" fill="#aaaaaa" opacity="1" font-size="5.8">+</text>
+      <text x="150.0" y="175.0" fill="#7b7b7b" opacity="1" font-size="5.8">#</text>
+      <text x="155.0" y="175.0" fill="#505050" opacity="1" font-size="5.8">#</text>
+      <text x="160.0" y="175.0" fill="#757575" opacity="1" font-size="5.8">#</text>
+      <text x="165.0" y="175.0" fill="#7e7e7e" opacity="1" font-size="5.8">+</text>
+      <text x="170.0" y="175.0" fill="#8c8c8c" opacity="1" font-size="5.8">+</text>
+      <text x="175.0" y="175.0" fill="#9d9d9d" opacity="1" font-size="5.8">+</text>
+      <text x="180.0" y="175.0" fill="#abadae" opacity="1" font-size="5.8">+</text>
+      <text x="185.0" y="175.0" fill="#a4a6a7" opacity="1" font-size="5.8">+</text>
+      <text x="190.0" y="175.0" fill="#929193" opacity="1" font-size="5.8">+</text>
+      <text x="195.0" y="175.0" fill="#4f4e50" opacity="1" font-size="5.8">#</text>
+      <text x="40.0" y="180.0" fill="#88898f" opacity="1" font-size="5.8">+</text>
+      <text x="45.0" y="180.0" fill="#53555e" opacity="1" font-size="5.8">#</text>
+      <text x="50.0" y="180.0" fill="#666871" opacity="1" font-size="5.8">#</text>
+      <text x="55.0" y="180.0" fill="#a5a7b0" opacity="1" font-size="5.8">+</text>
+      <text x="60.0" y="180.0" fill="#95989d" opacity="1" font-size="5.8">+</text>
+      <text x="65.0" y="180.0" fill="#b9bdbd" opacity="1" font-size="5.8">+</text>
+      <text x="70.0" y="180.0" fill="#bec1c6" opacity="1" font-size="5.8">+</text>
+      <text x="75.0" y="180.0" fill="#c0c3c8" opacity="1" font-size="5.8">+</text>
+      <text x="80.0" y="180.0" fill="#c0c2c5" opacity="1" font-size="5.8">+</text>
+      <text x="85.0" y="180.0" fill="#b2b4b7" opacity="1" font-size="5.8">+</text>
+      <text x="90.0" y="180.0" fill="#a6a8a9" opacity="1" font-size="5.8">+</text>
+      <text x="110.0" y="180.0" fill="#a3a2a4" opacity="1" font-size="5.8">+</text>
+      <text x="115.0" y="180.0" fill="#adacae" opacity="1" font-size="5.8">+</text>
+      <text x="135.0" y="180.0" fill="#7a7a7a" opacity="1" font-size="5.8">#</text>
+      <text x="140.0" y="180.0" fill="#767676" opacity="1" font-size="5.8">#</text>
+      <text x="145.0" y="180.0" fill="#989898" opacity="1" font-size="5.8">+</text>
+      <text x="150.0" y="180.0" fill="#7b7b7b" opacity="1" font-size="5.8">#</text>
+      <text x="155.0" y="180.0" fill="#727272" opacity="1" font-size="5.8">#</text>
+      <text x="160.0" y="180.0" fill="#6c6b6d" opacity="1" font-size="5.8">#</text>
+      <text x="165.0" y="180.0" fill="#a09fa1" opacity="1" font-size="5.8">+</text>
+      <text x="170.0" y="180.0" fill="#9a9c9d" opacity="1" font-size="5.8">+</text>
+      <text x="175.0" y="180.0" fill="#8b8d8e" opacity="1" font-size="5.8">+</text>
+      <text x="180.0" y="180.0" fill="#a4a6a7" opacity="1" font-size="5.8">+</text>
+      <text x="185.0" y="180.0" fill="#9c9e9f" opacity="1" font-size="5.8">+</text>
+      <text x="190.0" y="180.0" fill="#929193" opacity="1" font-size="5.8">+</text>
+      <text x="195.0" y="180.0" fill="#6d6c6e" opacity="1" font-size="5.8">#</text>
+      <text x="300.0" y="180.0" fill="#434546" opacity="1" font-size="5.8">#</text>
+      <text x="40.0" y="185.0" fill="#7c7d83" opacity="1" font-size="5.8">#</text>
+      <text x="45.0" y="185.0" fill="#565861" opacity="1" font-size="5.8">#</text>
+      <text x="50.0" y="185.0" fill="#70727b" opacity="1" font-size="5.8">#</text>
+      <text x="55.0" y="185.0" fill="#767881" opacity="1" font-size="5.8">#</text>
+      <text x="60.0" y="185.0" fill="#a5a8ad" opacity="1" font-size="5.8">+</text>
+      <text x="65.0" y="185.0" fill="#babebe" opacity="1" font-size="5.8">+</text>
+      <text x="70.0" y="185.0" fill="#bec1c6" opacity="1" font-size="5.8">+</text>
+      <text x="75.0" y="185.0" fill="#9fa2a7" opacity="1" font-size="5.8">+</text>
+      <text x="80.0" y="185.0" fill="#86888b" opacity="1" font-size="5.8">#</text>
+      <text x="110.0" y="185.0" fill="#585759" opacity="1" font-size="5.8">#</text>
+      <text x="135.0" y="185.0" fill="#4e4e4e" opacity="1" font-size="5.8">#</text>
+      <text x="140.0" y="185.0" fill="#797979" opacity="1" font-size="5.8">#</text>
+      <text x="145.0" y="185.0" fill="#6a6a6a" opacity="1" font-size="5.8">#</text>
+      <text x="150.0" y="185.0" fill="#8e8e8e" opacity="1" font-size="5.8">+</text>
+      <text x="155.0" y="185.0" fill="#949494" opacity="1" font-size="5.8">+</text>
+      <text x="160.0" y="185.0" fill="#afaeb0" opacity="1" font-size="5.8">+</text>
+      <text x="165.0" y="185.0" fill="#b4b3b5" opacity="1" font-size="5.8">+</text>
+      <text x="170.0" y="185.0" fill="#a3a5a6" opacity="1" font-size="5.8">+</text>
+      <text x="175.0" y="185.0" fill="#9a9c9d" opacity="1" font-size="5.8">+</text>
+      <text x="180.0" y="185.0" fill="#a4a6a7" opacity="1" font-size="5.8">+</text>
+      <text x="185.0" y="185.0" fill="#a1a3a4" opacity="1" font-size="5.8">+</text>
+      <text x="190.0" y="185.0" fill="#585759" opacity="1" font-size="5.8">#</text>
+      <text x="195.0" y="185.0" fill="#7e7d7f" opacity="1" font-size="5.8">#</text>
+      <text x="40.0" y="190.0" fill="#797a80" opacity="1" font-size="5.8">#</text>
+      <text x="45.0" y="190.0" fill="#919499" opacity="1" font-size="5.8">+</text>
+      <text x="50.0" y="190.0" fill="#72757a" opacity="1" font-size="5.8">#</text>
+      <text x="55.0" y="190.0" fill="#8b8e93" opacity="1" font-size="5.8">+</text>
+      <text x="60.0" y="190.0" fill="#b5b8bd" opacity="1" font-size="5.8">+</text>
+      <text x="65.0" y="190.0" fill="#b8bbc0" opacity="1" font-size="5.8">+</text>
+      <text x="70.0" y="190.0" fill="#adb0b5" opacity="1" font-size="5.8">+</text>
+      <text x="75.0" y="190.0" fill="#95989d" opacity="1" font-size="5.8">+</text>
+      <text x="80.0" y="190.0" fill="#6a6c6d" opacity="1" font-size="5.8">#</text>
+      <text x="140.0" y="190.0" fill="#717072" opacity="1" font-size="5.8">#</text>
+      <text x="145.0" y="190.0" fill="#969899" opacity="1" font-size="5.8">+</text>
+      <text x="150.0" y="190.0" fill="#9c9e9f" opacity="1" font-size="5.8">+</text>
+      <text x="155.0" y="190.0" fill="#999b9c" opacity="1" font-size="5.8">+</text>
+      <text x="160.0" y="190.0" fill="#c5c7c8" opacity="1" font-size="5.8">+</text>
+      <text x="165.0" y="190.0" fill="#afb1b2" opacity="1" font-size="5.8">+</text>
+      <text x="170.0" y="190.0" fill="#9c9e9f" opacity="1" font-size="5.8">+</text>
+      <text x="175.0" y="190.0" fill="#a2a4a5" opacity="1" font-size="5.8">+</text>
+      <text x="180.0" y="190.0" fill="#a7a9aa" opacity="1" font-size="5.8">+</text>
+      <text x="185.0" y="190.0" fill="#a0a2a3" opacity="1" font-size="5.8">+</text>
+      <text x="190.0" y="190.0" fill="#686769" opacity="1" font-size="5.8">#</text>
+      <text x="40.0" y="195.0" fill="#5e5f65" opacity="1" font-size="5.8">#</text>
+      <text x="45.0" y="195.0" fill="#3a3d42" opacity="1" font-size="5.8">#</text>
+      <text x="50.0" y="195.0" fill="#717479" opacity="1" font-size="5.8">#</text>
+      <text x="55.0" y="195.0" fill="#8d9095" opacity="1" font-size="5.8">+</text>
+      <text x="60.0" y="195.0" fill="#a9acb1" opacity="1" font-size="5.8">+</text>
+      <text x="65.0" y="195.0" fill="#abaeb3" opacity="1" font-size="5.8">+</text>
+      <text x="70.0" y="195.0" fill="#b0b3b8" opacity="1" font-size="5.8">+</text>
+      <text x="75.0" y="195.0" fill="#7a7d82" opacity="1" font-size="5.8">#</text>
+      <text x="145.0" y="195.0" fill="#6f7172" opacity="1" font-size="5.8">#</text>
+      <text x="150.0" y="195.0" fill="#adafb0" opacity="1" font-size="5.8">+</text>
+      <text x="155.0" y="195.0" fill="#959798" opacity="1" font-size="5.8">+</text>
+      <text x="160.0" y="195.0" fill="#929495" opacity="1" font-size="5.8">+</text>
+      <text x="165.0" y="195.0" fill="#a3a5a6" opacity="1" font-size="5.8">+</text>
+      <text x="170.0" y="195.0" fill="#9ea0a1" opacity="1" font-size="5.8">+</text>
+      <text x="175.0" y="195.0" fill="#afb1b2" opacity="1" font-size="5.8">+</text>
+      <text x="180.0" y="195.0" fill="#b0b2b3" opacity="1" font-size="5.8">+</text>
+      <text x="185.0" y="195.0" fill="#9c9e9f" opacity="1" font-size="5.8">#</text>
+      <text x="40.0" y="200.0" fill="#57585e" opacity="1" font-size="5.8">#</text>
+      <text x="45.0" y="200.0" fill="#696c71" opacity="1" font-size="5.8">#</text>
+      <text x="50.0" y="200.0" fill="#93969b" opacity="1" font-size="5.8">+</text>
+      <text x="55.0" y="200.0" fill="#9a9da2" opacity="1" font-size="5.8">+</text>
+      <text x="60.0" y="200.0" fill="#a2a5aa" opacity="1" font-size="5.8">+</text>
+      <text x="65.0" y="200.0" fill="#aaadb2" opacity="1" font-size="5.8">+</text>
+      <text x="70.0" y="200.0" fill="#92959a" opacity="1" font-size="5.8">+</text>
+      <text x="150.0" y="200.0" fill="#7a7c7d" opacity="1" font-size="5.8">#</text>
+      <text x="155.0" y="200.0" fill="#a5a7a8" opacity="1" font-size="5.8">+</text>
+      <text x="160.0" y="200.0" fill="#a1a3a4" opacity="1" font-size="5.8">+</text>
+      <text x="165.0" y="200.0" fill="#a9abac" opacity="1" font-size="5.8">+</text>
+      <text x="170.0" y="200.0" fill="#abadae" opacity="1" font-size="5.8">+</text>
+      <text x="175.0" y="200.0" fill="#b4b6b7" opacity="1" font-size="5.8">+</text>
+      <text x="180.0" y="200.0" fill="#9d9fa0" opacity="1" font-size="5.8">#</text>
+      <text x="15.0" y="205.0" fill="#46484b" opacity="1" font-size="5.8">#</text>
+      <text x="20.0" y="205.0" fill="#55575a" opacity="1" font-size="5.8">#</text>
+      <text x="25.0" y="205.0" fill="#515356" opacity="1" font-size="5.8">#</text>
+      <text x="45.0" y="205.0" fill="#525359" opacity="1" font-size="5.8">#</text>
+      <text x="50.0" y="205.0" fill="#898a90" opacity="1" font-size="5.8">+</text>
+      <text x="55.0" y="205.0" fill="#a0a1a7" opacity="1" font-size="5.8">+</text>
+      <text x="60.0" y="205.0" fill="#999ca1" opacity="1" font-size="5.8">+</text>
+      <text x="65.0" y="205.0" fill="#9698a1" opacity="1" font-size="5.8">+</text>
+      <text x="70.0" y="205.0" fill="#72757a" opacity="1" font-size="5.8">#</text>
+      <text x="155.0" y="205.0" fill="#878688" opacity="1" font-size="5.8">#</text>
+      <text x="160.0" y="205.0" fill="#949697" opacity="1" font-size="5.8">+</text>
+      <text x="165.0" y="205.0" fill="#a0a2a3" opacity="1" font-size="5.8">+</text>
+      <text x="170.0" y="205.0" fill="#a2a4a5" opacity="1" font-size="5.8">+</text>
+      <text x="175.0" y="205.0" fill="#9c9e9f" opacity="1" font-size="5.8">#</text>
+      <text x="200.0" y="205.0" fill="#464547" opacity="1" font-size="5.8">#</text>
+      <text x="20.0" y="210.0" fill="#47494c" opacity="1" font-size="5.8">#</text>
+      <text x="25.0" y="210.0" fill="#4f5154" opacity="1" font-size="5.8">#</text>
+      <text x="50.0" y="210.0" fill="#919298" opacity="1" font-size="5.8">+</text>
+      <text x="55.0" y="210.0" fill="#a5a6ac" opacity="1" font-size="5.8">+</text>
+      <text x="60.0" y="210.0" fill="#95989d" opacity="1" font-size="5.8">+</text>
+      <text x="65.0" y="210.0" fill="#5a5c65" opacity="1" font-size="5.8">#</text>
+      <text x="70.0" y="210.0" fill="#787b80" opacity="1" font-size="5.8">#</text>
+      <text x="125.0" y="210.0" fill="#868587" opacity="1" font-size="5.8">#</text>
+      <text x="160.0" y="210.0" fill="#848687" opacity="1" font-size="5.8">#</text>
+      <text x="165.0" y="210.0" fill="#8e9091" opacity="1" font-size="5.8">+</text>
+      <text x="170.0" y="210.0" fill="#7f8182" opacity="1" font-size="5.8">#</text>
+      <text x="50.0" y="215.0" fill="#797b7e" opacity="1" font-size="5.8">#</text>
+      <text x="55.0" y="215.0" fill="#909295" opacity="1" font-size="5.8">+</text>
+      <text x="60.0" y="215.0" fill="#84858d" opacity="1" font-size="5.8">+</text>
+      <text x="65.0" y="215.0" fill="#6a6a76" opacity="1" font-size="5.8">#</text>
+      <text x="50.0" y="220.0" fill="#4a4c4f" opacity="1" font-size="5.8">#</text>
+      <text x="55.0" y="220.0" fill="#616366" opacity="1" font-size="5.8">#</text>
+      <text x="60.0" y="220.0" fill="#74757d" opacity="1" font-size="5.8">#</text>
+      <text x="65.0" y="220.0" fill="#767682" opacity="1" font-size="5.8">#</text>
+      <text x="30.0" y="230.0" fill="#47494a" opacity="1" font-size="5.8">#</text>
+      <text x="135.0" y="235.0" fill="#525455" opacity="1" font-size="5.8">#</text>
+      <text x="80.0" y="255.0" fill="#7a7c7d" opacity="1" font-size="5.8">#</text>
+      <text x="160.0" y="255.0" fill="#a7a8b0" opacity="1" font-size="5.8">+</text>
+      <text x="165.0" y="255.0" fill="#abacb4" opacity="1" font-size="5.8">+</text>
+      <text x="170.0" y="255.0" fill="#a1a2aa" opacity="1" font-size="5.8">+</text>
+      <text x="175.0" y="255.0" fill="#8e8f97" opacity="1" font-size="5.8">+</text>
+      <text x="180.0" y="255.0" fill="#8c8e8f" opacity="1" font-size="5.8">#</text>
+      <text x="195.0" y="260.0" fill="#686a6b" opacity="1" font-size="5.8">#</text>
+      <text x="225.0" y="260.0" fill="#5c5e5f" opacity="1" font-size="5.8">#</text>
+      <text x="120.0" y="265.0" fill="#616062" opacity="1" font-size="5.8">#</text>
+      <text x="115.0" y="270.0" fill="#717374" opacity="1" font-size="5.8">#</text>
+      <text x="135.0" y="270.0" fill="#696a70" opacity="1" font-size="5.8">#</text>
+      <text x="140.0" y="270.0" fill="#87888e" opacity="1" font-size="5.8">#</text>
+      <text x="145.0" y="270.0" fill="#a4a5ab" opacity="1" font-size="5.8">+</text>
+      <text x="150.0" y="270.0" fill="#8a8b91" opacity="1" font-size="5.8">+</text>
+      <text x="155.0" y="270.0" fill="#83848a" opacity="1" font-size="5.8">+</text>
+      <text x="160.0" y="270.0" fill="#909398" opacity="1" font-size="5.8">#</text>
+      <text x="180.0" y="270.0" fill="#676771" opacity="1" font-size="5.8">#</text>
+      <text x="185.0" y="270.0" fill="#616268" opacity="1" font-size="5.8">#</text>
+      <text x="190.0" y="270.0" fill="#484a4d" opacity="1" font-size="5.8">#</text>
+      <text x="195.0" y="270.0" fill="#67696c" opacity="1" font-size="5.8">#</text>
+      <text x="205.0" y="270.0" fill="#75777a" opacity="1" font-size="5.8">#</text>
+      <text x="215.0" y="270.0" fill="#67696c" opacity="1" font-size="5.8">#</text>
+      <text x="225.0" y="270.0" fill="#56585b" opacity="1" font-size="5.8">#</text>
+      <text x="125.0" y="275.0" fill="#818386" opacity="1" font-size="5.8">#</text>
+      <text x="135.0" y="275.0" fill="#66676d" opacity="1" font-size="5.8">#</text>
+      <text x="140.0" y="275.0" fill="#96979d" opacity="1" font-size="5.8">+</text>
+      <text x="145.0" y="275.0" fill="#121319" opacity="1" font-size="5.8">#</text>
+      <text x="150.0" y="275.0" fill="#93949a" opacity="1" font-size="5.8">+</text>
+      <text x="155.0" y="275.0" fill="#5a5b61" opacity="1" font-size="5.8">#</text>
+      <text x="160.0" y="275.0" fill="#9c9fa4" opacity="1" font-size="5.8">+</text>
+      <text x="165.0" y="275.0" fill="#8e9196" opacity="1" font-size="5.8">+</text>
+      <text x="170.0" y="275.0" fill="#7e8083" opacity="1" font-size="5.8">+</text>
+      <text x="175.0" y="275.0" fill="#95979a" opacity="1" font-size="5.8">+</text>
+      <text x="180.0" y="275.0" fill="#7f7f89" opacity="1" font-size="5.8">#</text>
+      <text x="185.0" y="275.0" fill="#66676d" opacity="1" font-size="5.8">#</text>
+      <text x="205.0" y="275.0" fill="#727477" opacity="1" font-size="5.8">#</text>
+      <text x="210.0" y="275.0" fill="#4c4e51" opacity="1" font-size="5.8">#</text>
+      <text x="215.0" y="275.0" fill="#707275" opacity="1" font-size="5.8">#</text>
+      <text x="125.0" y="280.0" fill="#7f8184" opacity="1" font-size="5.8">#</text>
+      <text x="135.0" y="280.0" fill="#85868c" opacity="1" font-size="5.8">#</text>
+      <text x="140.0" y="280.0" fill="#55565c" opacity="1" font-size="5.8">#</text>
+      <text x="145.0" y="280.0" fill="#1d1f22" opacity="1" font-size="5.8">#</text>
+      <text x="150.0" y="280.0" fill="#46484b" opacity="1" font-size="5.8">#</text>
+      <text x="155.0" y="280.0" fill="#67696c" opacity="1" font-size="5.8">#</text>
+      <text x="160.0" y="280.0" fill="#98999f" opacity="1" font-size="5.8">+</text>
+      <text x="165.0" y="280.0" fill="#9a9ba1" opacity="1" font-size="5.8">+</text>
+      <text x="170.0" y="280.0" fill="#57595c" opacity="1" font-size="5.8">#</text>
+      <text x="175.0" y="280.0" fill="#939598" opacity="1" font-size="5.8">+</text>
+      <text x="180.0" y="280.0" fill="#98999f" opacity="1" font-size="5.8">+</text>
+      <text x="185.0" y="280.0" fill="#5a5b61" opacity="1" font-size="5.8">#</text>
+      <text x="205.0" y="280.0" fill="#595b5e" opacity="1" font-size="5.8">#</text>
+      <text x="210.0" y="280.0" fill="#66686b" opacity="1" font-size="5.8">#</text>
+      <text x="215.0" y="280.0" fill="#636568" opacity="1" font-size="5.8">#</text>
+      <text x="125.0" y="285.0" fill="#4f5154" opacity="1" font-size="5.8">#</text>
+      <text x="135.0" y="285.0" fill="#43444a" opacity="1" font-size="5.8">#</text>
+      <text x="140.0" y="285.0" fill="#515258" opacity="1" font-size="5.8">#</text>
+      <text x="145.0" y="285.0" fill="#6d6f72" opacity="1" font-size="5.8">#</text>
+      <text x="150.0" y="285.0" fill="#5a5c5f" opacity="1" font-size="5.8">#</text>
+      <text x="155.0" y="285.0" fill="#4b4d50" opacity="1" font-size="5.8">#</text>
+      <text x="160.0" y="285.0" fill="#696a70" opacity="1" font-size="5.8">#</text>
+      <text x="165.0" y="285.0" fill="#2f3036" opacity="1" font-size="5.8">#</text>
+      <text x="170.0" y="285.0" fill="#5a5c5f" opacity="1" font-size="5.8">#</text>
+      <text x="175.0" y="285.0" fill="#939598" opacity="1" font-size="5.8">+</text>
+      <text x="180.0" y="285.0" fill="#808187" opacity="1" font-size="5.8">#</text>
+      <text x="185.0" y="285.0" fill="#4f5056" opacity="1" font-size="5.8">#</text>
+      <text x="190.0" y="285.0" fill="#45464c" opacity="1" font-size="5.8">#</text>
+      <text x="205.0" y="285.0" fill="#696b6e" opacity="1" font-size="5.8">#</text>
+      <text x="210.0" y="285.0" fill="#8c8e91" opacity="1" font-size="5.8">#</text>
+      <text x="145.0" y="290.0" fill="#696b6b" opacity="1" font-size="5.8">#</text>
+      <text x="150.0" y="290.0" fill="#5e6061" opacity="1" font-size="5.8">#</text>
+      <text x="155.0" y="290.0" fill="#58595f" opacity="1" font-size="5.8">#</text>
+      <text x="160.0" y="290.0" fill="#7c7e81" opacity="1" font-size="5.8">#</text>
+      <text x="165.0" y="290.0" fill="#181a1d" opacity="1" font-size="5.8">#</text>
+      <text x="170.0" y="290.0" fill="#515356" opacity="1" font-size="5.8">#</text>
+      <text x="175.0" y="290.0" fill="#86888b" opacity="1" font-size="5.8">+</text>
+      <text x="180.0" y="290.0" fill="#4f5058" opacity="1" font-size="5.8">#</text>
+      <text x="195.0" y="290.0" fill="#65666c" opacity="1" font-size="5.8">#</text>
+      <text x="205.0" y="290.0" fill="#5a5c5d" opacity="1" font-size="5.8">#</text>
+      <text x="220.0" y="290.0" fill="#585759" opacity="1" font-size="5.8">#</text>
+      <text x="225.0" y="290.0" fill="#525155" opacity="1" font-size="5.8">#</text>
+      <text x="120.0" y="295.0" fill="#4b4a4c" opacity="1" font-size="5.8">#</text>
+      <text x="150.0" y="295.0" fill="#4d4f50" opacity="1" font-size="5.8">#</text>
+      <text x="155.0" y="295.0" fill="#494a50" opacity="1" font-size="5.8">#</text>
+      <text x="160.0" y="295.0" fill="#7d7f82" opacity="1" font-size="5.8">#</text>
+      <text x="165.0" y="295.0" fill="#66686b" opacity="1" font-size="5.8">#</text>
+      <text x="170.0" y="295.0" fill="#6e7073" opacity="1" font-size="5.8">#</text>
+      <text x="175.0" y="295.0" fill="#65676a" opacity="1" font-size="5.8">#</text>
+      <text x="120.0" y="300.0" fill="#4e4d4f" opacity="1" font-size="5.8">#</text>
+      <text x="160.0" y="300.0" fill="#686a6d" opacity="1" font-size="5.8">#</text>
+    </g>
+    <path class="scan" d="M0 0H320" stroke="#3178c6" stroke-width="2" />
+  </g>
+  <g class="name">
+    <text x="42" y="122" fill="#3178c6" font-family="monospace" font-size="11" letter-spacing="4">HELLO, WORLD. I'M</text>
+    <text x="42" y="205" font-family="monospace" font-weight="900" font-size="68" fill="url(#ascii)" stroke="#ecf4ff" stroke-width=".3">Heinz</text>
+    <text x="42" y="247" fill="#7df9ff" font-family="monospace" font-size="22" font-weight="600">Freelance Full-Stack Developer</text>
+    <path d="M42 324H170" stroke="url(#edge)" stroke-width="3" />
+    <text x="42" y="358" fill="#ecf4ff" font-size="16" font-family="monospace">TypeScript / JavaScript / CSS</text>
+    <text x="42" y="386" fill="#8a9bb9" font-size="12" font-family="monospace">Indonesia</text>
+  </g>
+  <path d="M40 451H960" stroke="#8a9bb9" stroke-opacity=".25" />
+  <g transform="translate(42 490)" font-family="monospace">
+    <text fill="#8a9bb9" font-size="10" letter-spacing="2">REPOSITORIES</text>
+    <text y="38" fill="#ecf4ff" font-size="28">28</text>
+    <circle class="pulse" cx="190" cy="-4" r="3" fill="#3178c6" />
+  </g>
+  <g transform="translate(282 490)" font-family="monospace">
+    <text fill="#8a9bb9" font-size="10" letter-spacing="2">STARS</text>
+    <text y="38" fill="#ecf4ff" font-size="28">8</text>
+    <circle class="pulse" cx="190" cy="-4" r="3" fill="#3178c6" />
+  </g>
+  <g transform="translate(522 490)" font-family="monospace">
+    <text fill="#8a9bb9" font-size="10" letter-spacing="2">CONTRIBUTIONS</text>
+    <text y="38" fill="#ecf4ff" font-size="28">458</text>
+    <circle class="pulse" cx="190" cy="-4" r="3" fill="#3178c6" />
+  </g>
+  <g transform="translate(762 490)" font-family="monospace">
+    <text fill="#8a9bb9" font-size="10" letter-spacing="2">FOLLOWERS</text>
+    <text y="38" fill="#ecf4ff" font-size="28">2</text>
+    <circle class="pulse" cx="190" cy="-4" r="3" fill="#3178c6" />
+  </g>
+</svg>

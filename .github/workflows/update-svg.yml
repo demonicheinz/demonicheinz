@@ -1,0 +1,61 @@
+name: Update profile SVGs
+
+on:
+  schedule:
+    - cron: "23 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/generate-profile.ts
+      - scripts/contribution-streak.ts
+      - scripts/quotes.json
+      - .github/workflows/update-svg.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-svg
+  cancel-in-progress: true
+
+jobs:
+  update:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        id: runtime
+        with:
+          node-version: 24
+
+      - name: Generate contribution streak card
+        id: streak
+        run: node scripts/generate-profile.ts streak
+        env:
+          GH_USERNAME: ${{ github.repository_owner }}
+
+      - name: Generate top languages card
+        id: stack
+        if: ${{ !cancelled() && steps.runtime.outcome == 'success' }}
+        run: node scripts/generate-profile.ts stack
+        env:
+          GH_USERNAME: ${{ github.repository_owner }}
+          GH_STATS_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
+
+      - name: Generate daily quote card
+        id: quote
+        if: ${{ !cancelled() && steps.runtime.outcome == 'success' }}
+        run: node scripts/generate-profile.ts quote
+
+      - name: Commit updated cards
+        if: ${{ !cancelled() && (steps.streak.outcome == 'success' || steps.stack.outcome == 'success' || steps.quote.outcome == 'success') }}
+        run: |
+          git add -- assets/streak.svg assets/stack.svg assets/quote.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "chore: refresh profile SVGs"
+          git push
