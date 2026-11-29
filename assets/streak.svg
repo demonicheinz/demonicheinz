@@ -33,15 +33,15 @@
   </style>
   <rect width="600" height="247" rx="24" fill="#080c18"/>
   <rect x="1" y="1" width="598" height="245" rx="23" fill="url(#grid)" stroke="#3178c6" stroke-opacity=".3"/>
-  <g clip-path="url(#panel-clip)" aria-hidden="true">
-    <path d="M24 81H576" stroke="#304463"/>
-    <rect class="sweep" x="0" y="80" width="240" height="2" fill="url(#signal)"/>
-  </g>
   <g class="frame-signal" aria-hidden="true">
     <circle r="5" fill="#7df9ff" opacity=".24"/>
     <circle r="2" fill="#7df9ff"/>
     <animateMotion dur="15s" repeatCount="indefinite"
       path="M576 1 A23 23 0 0 1 599 24 V223 A23 23 0 0 1 576 246 H24 A23 23 0 0 1 1 223 V24 A23 23 0 0 1 24 1 Z"/>
+  </g>
+  <g clip-path="url(#panel-clip)" aria-hidden="true">
+    <path d="M24 81H576" stroke="#304463"/>
+    <rect class="sweep" x="0" y="80" width="240" height="2" fill="url(#signal)"/>
   </g>
   <text x="32" y="40" class="heading" font-size="26">Contribution streak</text>
   <text x="32" y="63" class="muted" font-size="13">GitHub contribution calendar</text>
@@ -56,14 +56,14 @@
       <circle cx="300" cy="107" r="9" fill="#080c18" stroke="#944b94"/>
       <path d="M300 100c2 3 0 4 2 6l1-2c3 4 0 8-3 8a4 4 0 0 1-4-4c0-3 3-4 4-8z" fill="#ff91ce"/>
     </g>
-    <text x="104" y="140" dominant-baseline="central" class="neon" font-size="28" font-weight="700">1,527</text>
-    <text x="300" y="140" dominant-baseline="central" font-size="25" font-weight="700" style="fill:#ffaad7">0</text>
+    <text x="104" y="140" dominant-baseline="central" class="neon" font-size="28" font-weight="700">1,528</text>
+    <text x="300" y="140" dominant-baseline="central" font-size="25" font-weight="700" style="fill:#ffaad7">1</text>
     <text x="492" y="140" dominant-baseline="central" class="neon" font-size="28" font-weight="700">365</text>
     <text x="104" y="198" font-size="13">Total contributions</text>
     <text x="300" y="198" font-size="13">Current streak</text>
     <text x="492" y="198" font-size="13">Longest streak</text>
     <text x="104" y="220" class="muted" font-size="10.5">Since Jan 1, 2023</text>
-    <text x="300" y="220" class="muted" font-size="10.5">As of Nov 28, 2026</text>
+    <text x="300" y="220" class="muted" font-size="10.5">As of Nov 29, 2026</text>
     <text x="492" y="220" class="muted" font-size="10.5">Jan 1, 2023 – Dec 31, 2023</text>
   </g>
 </svg>

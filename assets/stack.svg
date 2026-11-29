@@ -33,15 +33,15 @@
   </style>
   <rect width="600" height="327" rx="24" fill="#080c18"/>
   <rect x="1" y="1" width="598" height="325" rx="23" fill="url(#grid)" stroke="#3178c6" stroke-opacity=".3"/>
-  <g clip-path="url(#panel-clip)" aria-hidden="true">
-    <path d="M24 81H576" stroke="#304463"/>
-    <rect class="sweep" x="0" y="80" width="240" height="2" fill="url(#signal)"/>
-  </g>
   <g class="frame-signal" aria-hidden="true">
     <circle r="5" fill="#7df9ff" opacity=".24"/>
     <circle r="2" fill="#7df9ff"/>
     <animateMotion dur="15s" repeatCount="indefinite"
       path="M576 1 A23 23 0 0 1 599 24 V303 A23 23 0 0 1 576 326 H24 A23 23 0 0 1 1 303 V24 A23 23 0 0 1 24 1 Z"/>
+  </g>
+  <g clip-path="url(#panel-clip)" aria-hidden="true">
+    <path d="M24 81H576" stroke="#304463"/>
+    <rect class="sweep" x="0" y="80" width="240" height="2" fill="url(#signal)"/>
   </g>
   <text x="32" y="40" class="heading" font-size="26">Top languages</text>
   <text x="32" y="63" class="muted" font-size="13">Share of code in public non-fork repositories</text>
@@ -51,9 +51,9 @@
       <text x="14" y="12" text-anchor="middle" font-size="9" font-weight="700">TS</text>
     </g>
     <text x="70" y="115" font-size="15">TypeScript</text>
-    <text x="568" y="115" class="neon" text-anchor="end" font-size="14">46.3%</text>
+    <text x="568" y="115" class="neon" text-anchor="end" font-size="14">46.4%</text>
     <rect x="32" y="125" width="536" height="5" rx="2.5" fill="#26334e"/>
-    <rect class="bar" x="32" y="125" width="248.15" height="5" rx="2.5" fill="#3178c6" style="--delay: 0ms"/>
+    <rect class="bar" x="32" y="125" width="248.57" height="5" rx="2.5" fill="#3178c6" style="--delay: 0ms"/>
   </g>
   <g>
     <g transform="translate(32 144)" aria-hidden="true">
@@ -63,7 +63,7 @@
     <text x="70" y="158" font-size="15">JavaScript</text>
     <text x="568" y="158" class="neon" text-anchor="end" font-size="14">30.7%</text>
     <rect x="32" y="168" width="536" height="5" rx="2.5" fill="#26334e"/>
-    <rect class="bar" x="32" y="168" width="164.62" height="5" rx="2.5" fill="#f1e05a" style="--delay: 90ms"/>
+    <rect class="bar" x="32" y="168" width="164.38" height="5" rx="2.5" fill="#f1e05a" style="--delay: 90ms"/>
   </g>
   <g>
     <g transform="translate(32 187)" aria-hidden="true">
@@ -73,7 +73,7 @@
     <text x="70" y="201" font-size="15">CSS</text>
     <text x="568" y="201" class="neon" text-anchor="end" font-size="14">16.1%</text>
     <rect x="32" y="211" width="536" height="5" rx="2.5" fill="#26334e"/>
-    <rect class="bar" x="32" y="211" width="86.53" height="5" rx="2.5" fill="#a78bfa" style="--delay: 180ms"/>
+    <rect class="bar" x="32" y="211" width="86.40" height="5" rx="2.5" fill="#a78bfa" style="--delay: 180ms"/>
   </g>
   <g>
     <g transform="translate(32 230)" aria-hidden="true">
@@ -83,7 +83,7 @@
     <text x="70" y="244" font-size="15">PHP</text>
     <text x="568" y="244" class="neon" text-anchor="end" font-size="14">5.5%</text>
     <rect x="32" y="254" width="536" height="5" rx="2.5" fill="#26334e"/>
-    <rect class="bar" x="32" y="254" width="29.28" height="5" rx="2.5" fill="#777bb4" style="--delay: 270ms"/>
+    <rect class="bar" x="32" y="254" width="29.23" height="5" rx="2.5" fill="#777bb4" style="--delay: 270ms"/>
   </g>
   <g>
     <g transform="translate(32 273)" aria-hidden="true">
@@ -93,6 +93,6 @@
     <text x="70" y="287" font-size="15">HTML</text>
     <text x="568" y="287" class="neon" text-anchor="end" font-size="14">0.7%</text>
     <rect x="32" y="297" width="536" height="5" rx="2.5" fill="#26334e"/>
-    <rect class="bar" x="32" y="297" width="3.81" height="5" rx="2.5" fill="#e34c26" style="--delay: 360ms"/>
+    <rect class="bar" x="32" y="297" width="3.80" height="5" rx="2.5" fill="#e34c26" style="--delay: 360ms"/>
   </g>
 </svg>
