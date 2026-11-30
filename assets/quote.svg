@@ -40,8 +40,8 @@
       path="M576 1 A23 23 0 0 1 599 24 V119 A23 23 0 0 1 576 142 H24 A23 23 0 0 1 1 119 V24 A23 23 0 0 1 24 1 Z"/>
   </g>
 
-  <desc id="quote-description">Working software is the primary measure of progress. — Agile Manifesto</desc>
-  <text x="300" y="50" text-anchor="middle" font-size="19" style="fill:#dfd3ff">“Working software is the primary measure of</text>
-  <text x="300" y="77" text-anchor="middle" font-size="19" style="fill:#dfd3ff">progress.”</text>
+  <desc id="quote-description">Simplicity—the art of maximizing the amount of work not done—is essential. — Agile Manifesto</desc>
+  <text x="300" y="50" text-anchor="middle" font-size="19" style="fill:#dfd3ff">“Simplicity—the art of maximizing the</text>
+  <text x="300" y="77" text-anchor="middle" font-size="19" style="fill:#dfd3ff">amount of work not done—is essential.”</text>
   <text x="568" y="118" text-anchor="end" font-size="13" style="fill:#7df9ff">— Agile Manifesto</text>
 </svg>
