@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="170" viewBox="0 0 600 170" role="img" aria-label="Daily programming quote" aria-describedby="quote-description">
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="116" viewBox="0 0 600 116" role="img" aria-label="Daily programming quote" aria-describedby="quote-description">
 
   <defs>
     <linearGradient id="signal">
@@ -9,7 +9,7 @@
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M32 0H0V32" fill="none" stroke="#8a9bb9" stroke-opacity=".08"/>
     </pattern>
-    <clipPath id="panel-clip"><rect x="1" y="1" width="598" height="168" rx="23"/></clipPath>
+    <clipPath id="panel-clip"><rect x="1" y="1" width="598" height="114" rx="23"/></clipPath>
   </defs>
   <style>
     text { font-family: ui-monospace, Consolas, monospace; fill: #edf4ff; }
@@ -31,18 +31,16 @@
       .frame-signal { display: none; }
     }
   </style>
-  <rect width="600" height="170" rx="24" fill="#080c18"/>
-  <rect x="1" y="1" width="598" height="168" rx="23" fill="url(#grid)" stroke="#3178c6" stroke-opacity=".3"/>
+  <rect width="600" height="116" rx="24" fill="#080c18"/>
+  <rect x="1" y="1" width="598" height="114" rx="23" fill="url(#grid)" stroke="#3178c6" stroke-opacity=".3"/>
   <g class="frame-signal" aria-hidden="true">
     <circle r="5" fill="#7df9ff" opacity=".24"/>
     <circle r="2" fill="#7df9ff"/>
     <animateMotion dur="15s" repeatCount="indefinite"
-      path="M576 1 A23 23 0 0 1 599 24 V146 A23 23 0 0 1 576 169 H24 A23 23 0 0 1 1 146 V24 A23 23 0 0 1 24 1 Z"/>
+      path="M576 1 A23 23 0 0 1 599 24 V92 A23 23 0 0 1 576 115 H24 A23 23 0 0 1 1 92 V24 A23 23 0 0 1 24 1 Z"/>
   </g>
 
-  <desc id="quote-description">For each desired change, make the change easy (warning: this may be hard), then make the easy change. — Kent Beck</desc>
-  <text x="300" y="50" text-anchor="middle" font-size="19" style="fill:#dfd3ff">“For each desired change, make the change</text>
-  <text x="300" y="77" text-anchor="middle" font-size="19" style="fill:#dfd3ff">easy (warning: this may be hard), then make</text>
-  <text x="300" y="104" text-anchor="middle" font-size="19" style="fill:#dfd3ff">the easy change.”</text>
-  <text x="568" y="145" text-anchor="end" font-size="13" style="fill:#7df9ff">— Kent Beck</text>
+  <desc id="quote-description">Hope is not a strategy. — Google SRE</desc>
+  <text x="300" y="50" text-anchor="middle" font-size="19" style="fill:#dfd3ff">“Hope is not a strategy.”</text>
+  <text x="568" y="91" text-anchor="end" font-size="13" style="fill:#7df9ff">— Google SRE</text>
 </svg>
