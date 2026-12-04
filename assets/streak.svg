@@ -63,7 +63,7 @@
     <text x="300" y="198" font-size="13">Current streak</text>
     <text x="492" y="198" font-size="13">Longest streak</text>
     <text x="104" y="220" class="muted" font-size="10.5">Since Jan 1, 2023</text>
-    <text x="300" y="220" class="muted" font-size="10.5">As of Dec 2, 2026</text>
+    <text x="300" y="220" class="muted" font-size="10.5">As of Dec 4, 2026</text>
     <text x="492" y="220" class="muted" font-size="10.5">Jan 1, 2023 – Dec 31, 2023</text>
   </g>
 </svg>

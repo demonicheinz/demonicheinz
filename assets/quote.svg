@@ -40,7 +40,7 @@
       path="M576 1 A23 23 0 0 1 599 24 V92 A23 23 0 0 1 576 115 H24 A23 23 0 0 1 1 92 V24 A23 23 0 0 1 24 1 Z"/>
   </g>
 
-  <desc id="quote-description">Hope is not a strategy. — Google SRE</desc>
-  <text x="300" y="50" text-anchor="middle" font-size="19" style="fill:#dfd3ff">“Hope is not a strategy.”</text>
-  <text x="568" y="91" text-anchor="end" font-size="13" style="fill:#7df9ff">— Google SRE</text>
+  <desc id="quote-description">Everything fails, all the time. — Werner Vogels</desc>
+  <text x="300" y="50" text-anchor="middle" font-size="19" style="fill:#dfd3ff">“Everything fails, all the time.”</text>
+  <text x="568" y="91" text-anchor="end" font-size="13" style="fill:#7df9ff">— Werner Vogels</text>
 </svg>
