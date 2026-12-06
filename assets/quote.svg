@@ -40,8 +40,8 @@
       path="M576 1 A23 23 0 0 1 599 24 V119 A23 23 0 0 1 576 142 H24 A23 23 0 0 1 1 119 V24 A23 23 0 0 1 24 1 Z"/>
   </g>
 
-  <desc id="quote-description">A little copying is better than a little dependency. — Rob Pike</desc>
-  <text x="300" y="50" text-anchor="middle" font-size="19" style="fill:#dfd3ff">“A little copying is better than a little</text>
-  <text x="300" y="77" text-anchor="middle" font-size="19" style="fill:#dfd3ff">dependency.”</text>
+  <desc id="quote-description">The bigger the interface, the weaker the abstraction. — Rob Pike</desc>
+  <text x="300" y="50" text-anchor="middle" font-size="19" style="fill:#dfd3ff">“The bigger the interface, the weaker the</text>
+  <text x="300" y="77" text-anchor="middle" font-size="19" style="fill:#dfd3ff">abstraction.”</text>
   <text x="568" y="118" text-anchor="end" font-size="13" style="fill:#7df9ff">— Rob Pike</text>
 </svg>
