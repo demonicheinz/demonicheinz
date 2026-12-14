@@ -40,7 +40,7 @@
       path="M576 1 A23 23 0 0 1 599 24 V92 A23 23 0 0 1 576 115 H24 A23 23 0 0 1 1 92 V24 A23 23 0 0 1 24 1 Z"/>
   </g>
 
-  <desc id="quote-description">Small. Fast. Reliable. Choose any three. — SQLite</desc>
-  <text x="300" y="50" text-anchor="middle" font-size="19" style="fill:#dfd3ff">“Small. Fast. Reliable. Choose any three.”</text>
-  <text x="568" y="91" text-anchor="end" font-size="13" style="fill:#7df9ff">— SQLite</text>
+  <desc id="quote-description">git — the stupid content tracker — Git Documentation</desc>
+  <text x="300" y="50" text-anchor="middle" font-size="19" style="fill:#dfd3ff">“git — the stupid content tracker”</text>
+  <text x="568" y="91" text-anchor="end" font-size="13" style="fill:#7df9ff">— Git Documentation</text>
 </svg>
