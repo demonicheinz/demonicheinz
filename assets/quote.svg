@@ -40,8 +40,8 @@
       path="M576 1 A23 23 0 0 1 599 24 V119 A23 23 0 0 1 576 142 H24 A23 23 0 0 1 1 119 V24 A23 23 0 0 1 24 1 Z"/>
   </g>
 
-  <desc id="quote-description">Functions should be short and sweet, and do just one thing. — Linux Kernel Coding Style</desc>
-  <text x="300" y="50" text-anchor="middle" font-size="19" style="fill:#dfd3ff">“Functions should be short and sweet, and</text>
-  <text x="300" y="77" text-anchor="middle" font-size="19" style="fill:#dfd3ff">do just one thing.”</text>
-  <text x="568" y="118" text-anchor="end" font-size="13" style="fill:#7df9ff">— Linux Kernel Coding Style</text>
+  <desc id="quote-description">C is quirky, flawed, and an enormous success. — Dennis Ritchie</desc>
+  <text x="300" y="50" text-anchor="middle" font-size="19" style="fill:#dfd3ff">“C is quirky, flawed, and an enormous</text>
+  <text x="300" y="77" text-anchor="middle" font-size="19" style="fill:#dfd3ff">success.”</text>
+  <text x="568" y="118" text-anchor="end" font-size="13" style="fill:#7df9ff">— Dennis Ritchie</text>
 </svg>
